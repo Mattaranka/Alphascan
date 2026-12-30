@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-29T23:30:01.239996+00:00",
-  "scan_date": "2026-12-29",
+  "generated_at": "2026-12-30T23:33:02.675134+00:00",
+  "scan_date": "2026-12-30",
   "nb_tickers_ok": 108,
   "nb_tickers_erreur": 3,
   "tickers": [
     {
-      "ticker": "SW.PA",
-      "nom": "Sodexo",
-      "date": "2026-12-28",
-      "close": 62.5,
-      "ema20": 61.814,
-      "ema50": 59.903,
-      "ema200": 53.982,
-      "rsi14": 57.9,
-      "atr14": 1.049,
-      "atr_pct": 1.68,
+      "ticker": "VIRP.PA",
+      "nom": "Virbac",
+      "date": "2026-12-29",
+      "close": 387.5,
+      "ema20": 374.178,
+      "ema50": 360.474,
+      "ema200": 344.812,
+      "rsi14": 66.6,
+      "atr14": 7.337,
+      "atr_pct": 1.89,
       "atr_rising": true,
-      "vol_ratio": 0.57,
-      "high_52w": 63.637,
-      "dist_52w_pct": -1.79,
+      "vol_ratio": 0.59,
+      "high_52w": 390.5,
+      "dist_52w_pct": -0.77,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -26,8 +26,57 @@
         "near_ema200": false
       },
       "momentum_score": 85.0,
-      "phase": "distribution",
-      "phase_label": "Phase 4 - Distribution / faiblesse",
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-04-17",
+          "low": 365.387,
+          "high": 387.789,
+          "close": 381.815,
+          "vol_ratio": 2.17
+        },
+        {
+          "date": "2026-12-18",
+          "low": 370.25,
+          "high": 376.0,
+          "close": 372.0,
+          "vol_ratio": 2.14
+        },
+        {
+          "date": "2026-12-10",
+          "low": 367.5,
+          "high": 375.5,
+          "close": 368.5,
+          "vol_ratio": 2.74
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "SW.PA",
+      "nom": "Sodexo",
+      "date": "2026-12-29",
+      "close": 62.55,
+      "ema20": 61.884,
+      "ema50": 60.006,
+      "ema200": 54.068,
+      "rsi14": 58.2,
+      "atr14": 1.01,
+      "atr_pct": 1.61,
+      "atr_rising": false,
+      "vol_ratio": 1.07,
+      "high_52w": 63.637,
+      "dist_52w_pct": -1.71,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 82.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
         {
           "date": "2026-12-18",
@@ -54,69 +103,20 @@
       "zones_count": 18
     },
     {
-      "ticker": "PUB.PA",
-      "nom": "Publicis Groupe",
-      "date": "2026-12-28",
-      "close": 105.55,
-      "ema20": 104.056,
-      "ema50": 102.631,
-      "ema200": 94.194,
-      "rsi14": 56.5,
-      "atr14": 1.877,
-      "atr_pct": 1.78,
-      "atr_rising": true,
-      "vol_ratio": 0.36,
-      "high_52w": 109.55,
-      "dist_52w_pct": -3.65,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 80.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-12-18",
-          "low": 100.65,
-          "high": 102.3,
-          "close": 101.7,
-          "vol_ratio": 4.09
-        },
-        {
-          "date": "2026-09-17",
-          "low": 96.5,
-          "high": 98.04,
-          "close": 97.52,
-          "vol_ratio": 2.13
-        },
-        {
-          "date": "2025-02-28",
-          "low": 87.405,
-          "high": 89.486,
-          "close": 87.921,
-          "vol_ratio": 2.92
-        }
-      ],
-      "zones_count": 14
-    },
-    {
       "ticker": "COFA.PA",
       "nom": "Coface",
-      "date": "2026-12-28",
-      "close": 16.64,
-      "ema20": 16.161,
-      "ema50": 16.003,
-      "ema200": 15.581,
-      "rsi14": 67.4,
-      "atr14": 0.24,
-      "atr_pct": 1.44,
+      "date": "2026-12-29",
+      "close": 16.7,
+      "ema20": 16.212,
+      "ema50": 16.03,
+      "ema200": 15.593,
+      "rsi14": 68.6,
+      "atr14": 0.236,
+      "atr_pct": 1.41,
       "atr_rising": true,
-      "vol_ratio": 0.53,
+      "vol_ratio": 0.72,
       "high_52w": 17.62,
-      "dist_52w_pct": -5.56,
+      "dist_52w_pct": -5.22,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -152,69 +152,20 @@
       "zones_count": 17
     },
     {
-      "ticker": "BOL.PA",
-      "nom": "Bollore",
-      "date": "2026-12-28",
-      "close": 4.028,
-      "ema20": 3.893,
-      "ema50": 3.809,
-      "ema200": 3.746,
-      "rsi14": 68.7,
-      "atr14": 0.057,
-      "atr_pct": 1.43,
-      "atr_rising": true,
-      "vol_ratio": 0.5,
-      "high_52w": 4.196,
-      "dist_52w_pct": -4.0,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 80.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-06-26",
-          "low": 3.984,
-          "high": 4.1,
-          "close": 4.1,
-          "vol_ratio": 2.3
-        },
-        {
-          "date": "2026-06-30",
-          "low": 4.042,
-          "high": 4.13,
-          "close": 4.056,
-          "vol_ratio": 2.18
-        },
-        {
-          "date": "2026-06-23",
-          "low": 3.91,
-          "high": 4.01,
-          "close": 4.01,
-          "vol_ratio": 3.83
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "SAN.PA",
       "nom": "Sanofi",
-      "date": "2026-12-28",
-      "close": 100.68,
-      "ema20": 97.507,
-      "ema50": 91.342,
-      "ema200": 81.521,
-      "rsi14": 69.0,
-      "atr14": 1.966,
-      "atr_pct": 1.95,
+      "date": "2026-12-29",
+      "close": 100.5,
+      "ema20": 97.792,
+      "ema50": 91.701,
+      "ema200": 81.71,
+      "rsi14": 68.0,
+      "atr14": 1.872,
+      "atr_pct": 1.86,
       "atr_rising": false,
-      "vol_ratio": 0.47,
+      "vol_ratio": 0.6,
       "high_52w": 102.36,
-      "dist_52w_pct": -1.64,
+      "dist_52w_pct": -1.82,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -250,69 +201,20 @@
       "zones_count": 17
     },
     {
-      "ticker": "OR.PA",
-      "nom": "L'Oreal",
-      "date": "2026-12-28",
-      "close": 456.4,
-      "ema20": 453.373,
-      "ema50": 440.983,
-      "ema200": 403.418,
-      "rsi14": 56.5,
-      "atr14": 6.797,
-      "atr_pct": 1.49,
-      "atr_rising": false,
-      "vol_ratio": 0.29,
-      "high_52w": 469.55,
-      "dist_52w_pct": -2.8,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 75.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-10-30",
-          "low": 427.225,
-          "high": 436.95,
-          "close": 436.95,
-          "vol_ratio": 2.15
-        },
-        {
-          "date": "2026-10-23",
-          "low": 424.3,
-          "high": 438.65,
-          "close": 436.3,
-          "vol_ratio": 2.69
-        },
-        {
-          "date": "2026-05-29",
-          "low": 382.55,
-          "high": 394.5,
-          "close": 382.55,
-          "vol_ratio": 3.24
-        }
-      ],
-      "zones_count": 12
-    },
-    {
       "ticker": "BVI.PA",
       "nom": "Bureau Veritas",
-      "date": "2026-12-28",
-      "close": 32.75,
-      "ema20": 32.244,
-      "ema50": 31.034,
-      "ema200": 28.499,
-      "rsi14": 65.3,
-      "atr14": 0.476,
-      "atr_pct": 1.45,
+      "date": "2026-12-29",
+      "close": 32.79,
+      "ema20": 32.296,
+      "ema50": 31.103,
+      "ema200": 28.542,
+      "rsi14": 65.8,
+      "atr14": 0.455,
+      "atr_pct": 1.39,
       "atr_rising": false,
-      "vol_ratio": 0.33,
+      "vol_ratio": 0.54,
       "high_52w": 33.31,
-      "dist_52w_pct": -1.68,
+      "dist_52w_pct": -1.56,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -348,69 +250,20 @@
       "zones_count": 15
     },
     {
-      "ticker": "IPN.PA",
-      "nom": "Ipsen",
-      "date": "2026-12-28",
-      "close": 178.4,
-      "ema20": 175.06,
-      "ema50": 168.828,
-      "ema200": 157.084,
-      "rsi14": 63.3,
-      "atr14": 3.241,
-      "atr_pct": 1.82,
-      "atr_rising": false,
-      "vol_ratio": 0.41,
-      "high_52w": 183.6,
-      "dist_52w_pct": -2.83,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 75.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-12-18",
-          "low": 172.0,
-          "high": 175.2,
-          "close": 172.8,
-          "vol_ratio": 3.31
-        },
-        {
-          "date": "2026-11-30",
-          "low": 169.5,
-          "high": 172.9,
-          "close": 171.8,
-          "vol_ratio": 2.54
-        },
-        {
-          "date": "2026-07-30",
-          "low": 157.2,
-          "high": 168.7,
-          "close": 157.2,
-          "vol_ratio": 2.12
-        }
-      ],
-      "zones_count": 18
-    },
-    {
       "ticker": "GET.PA",
       "nom": "Getlink",
-      "date": "2026-12-28",
-      "close": 21.04,
-      "ema20": 20.689,
-      "ema50": 20.281,
-      "ema200": 18.873,
-      "rsi14": 63.7,
-      "atr14": 0.237,
+      "date": "2026-12-29",
+      "close": 20.9,
+      "ema20": 20.709,
+      "ema50": 20.305,
+      "ema200": 18.893,
+      "rsi14": 58.6,
+      "atr14": 0.234,
       "atr_pct": 1.12,
       "atr_rising": false,
-      "vol_ratio": 0.35,
+      "vol_ratio": 0.42,
       "high_52w": 21.12,
-      "dist_52w_pct": -0.38,
+      "dist_52w_pct": -1.04,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -446,22 +299,169 @@
       "zones_count": 19
     },
     {
-      "ticker": "AMUN.PA",
-      "nom": "Amundi",
-      "date": "2026-12-28",
-      "close": 100.3,
-      "ema20": 97.253,
-      "ema50": 95.268,
-      "ema200": 87.798,
-      "rsi14": 63.8,
-      "atr14": 1.544,
-      "atr_pct": 1.54,
+      "ticker": "SOP.PA",
+      "nom": "Sopra Steria",
+      "date": "2026-12-29",
+      "close": 207.0,
+      "ema20": 198.42,
+      "ema50": 192.236,
+      "ema200": 171.114,
+      "rsi14": 65.0,
+      "atr14": 4.666,
+      "atr_pct": 2.25,
       "atr_rising": false,
-      "vol_ratio": 0.36,
-      "high_52w": 100.7,
-      "dist_52w_pct": -0.4,
+      "vol_ratio": 0.52,
+      "high_52w": 210.4,
+      "dist_52w_pct": -1.62,
       "signals": {
         "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 75.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2025-06-20",
+          "low": 197.249,
+          "high": 202.272,
+          "close": 197.442,
+          "vol_ratio": 2.44
+        },
+        {
+          "date": "2026-07-29",
+          "low": 188.7,
+          "high": 202.2,
+          "close": 195.6,
+          "vol_ratio": 4.53
+        },
+        {
+          "date": "2026-12-09",
+          "low": 192.5,
+          "high": 198.2,
+          "close": 194.8,
+          "vol_ratio": 2.08
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "DEC.PA",
+      "nom": "JCDecaux",
+      "date": "2026-12-29",
+      "close": 27.54,
+      "ema20": 27.048,
+      "ema50": 26.544,
+      "ema200": 23.098,
+      "rsi14": 59.4,
+      "atr14": 0.479,
+      "atr_pct": 1.74,
+      "atr_rising": false,
+      "vol_ratio": 0.67,
+      "high_52w": 28.3,
+      "dist_52w_pct": -2.69,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 75.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-12-01",
+          "low": 26.36,
+          "high": 28.04,
+          "close": 26.76,
+          "vol_ratio": 3.43
+        },
+        {
+          "date": "2026-11-05",
+          "low": 26.32,
+          "high": 27.44,
+          "close": 26.76,
+          "vol_ratio": 2.42
+        },
+        {
+          "date": "2026-09-18",
+          "low": 24.38,
+          "high": 25.26,
+          "close": 25.26,
+          "vol_ratio": 4.17
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "LI.PA",
+      "nom": "Klepierre",
+      "date": "2026-12-29",
+      "close": 40.08,
+      "ema20": 39.208,
+      "ema50": 38.207,
+      "ema200": 36.201,
+      "rsi14": 68.3,
+      "atr14": 0.469,
+      "atr_pct": 1.17,
+      "atr_rising": false,
+      "vol_ratio": 0.66,
+      "high_52w": 40.38,
+      "dist_52w_pct": -0.74,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 75.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-11-30",
+          "low": 38.14,
+          "high": 38.42,
+          "close": 38.3,
+          "vol_ratio": 3.58
+        },
+        {
+          "date": "2026-08-31",
+          "low": 37.46,
+          "high": 37.82,
+          "close": 37.46,
+          "vol_ratio": 2.86
+        },
+        {
+          "date": "2026-09-18",
+          "low": 36.54,
+          "high": 36.84,
+          "close": 36.62,
+          "vol_ratio": 2.55
+        }
+      ],
+      "zones_count": 18
+    },
+    {
+      "ticker": "AMUN.PA",
+      "nom": "Amundi",
+      "date": "2026-12-29",
+      "close": 100.9,
+      "ema20": 97.6,
+      "ema50": 95.489,
+      "ema200": 87.928,
+      "rsi14": 65.4,
+      "atr14": 1.491,
+      "atr_pct": 1.48,
+      "atr_rising": false,
+      "vol_ratio": 0.6,
+      "high_52w": 101.1,
+      "dist_52w_pct": -0.2,
+      "signals": {
+        "breakout_52w": true,
         "volume_spike": false,
         "ema_cross": null,
         "near_ema200": false
@@ -495,69 +495,20 @@
       "zones_count": 20
     },
     {
-      "ticker": "VIRP.PA",
-      "nom": "Virbac",
-      "date": "2026-12-28",
-      "close": 383.0,
-      "ema20": 372.776,
-      "ema50": 359.371,
-      "ema200": 344.383,
-      "rsi14": 63.7,
-      "atr14": 7.516,
-      "atr_pct": 1.96,
-      "atr_rising": false,
-      "vol_ratio": 0.72,
-      "high_52w": 390.5,
-      "dist_52w_pct": -1.92,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 75.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-04-17",
-          "low": 365.387,
-          "high": 387.789,
-          "close": 381.815,
-          "vol_ratio": 2.17
-        },
-        {
-          "date": "2026-12-18",
-          "low": 370.25,
-          "high": 376.0,
-          "close": 372.0,
-          "vol_ratio": 2.14
-        },
-        {
-          "date": "2026-12-10",
-          "low": 367.5,
-          "high": 375.5,
-          "close": 368.5,
-          "vol_ratio": 2.74
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "MMT.PA",
       "nom": "M6 Metropole Television",
-      "date": "2026-12-28",
-      "close": 12.5,
-      "ema20": 12.103,
-      "ema50": 11.641,
-      "ema200": 11.424,
-      "rsi14": 66.4,
-      "atr14": 0.305,
-      "atr_pct": 2.44,
+      "date": "2026-12-29",
+      "close": 12.52,
+      "ema20": 12.143,
+      "ema50": 11.675,
+      "ema200": 11.435,
+      "rsi14": 66.8,
+      "atr14": 0.291,
+      "atr_pct": 2.33,
       "atr_rising": true,
-      "vol_ratio": 0.27,
+      "vol_ratio": 0.28,
       "high_52w": 14.0,
-      "dist_52w_pct": -10.71,
+      "dist_52w_pct": -10.57,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -595,18 +546,18 @@
     {
       "ticker": "ENX.PA",
       "nom": "Euronext",
-      "date": "2026-12-28",
-      "close": 180.6,
-      "ema20": 175.827,
-      "ema50": 172.157,
-      "ema200": 157.822,
-      "rsi14": 60.7,
-      "atr14": 2.956,
-      "atr_pct": 1.64,
+      "date": "2026-12-29",
+      "close": 181.6,
+      "ema20": 176.376,
+      "ema50": 172.528,
+      "ema200": 158.059,
+      "rsi14": 62.1,
+      "atr14": 2.83,
+      "atr_pct": 1.56,
       "atr_rising": false,
-      "vol_ratio": 0.35,
-      "high_52w": 180.7,
-      "dist_52w_pct": -0.06,
+      "vol_ratio": 0.51,
+      "high_52w": 181.6,
+      "dist_52w_pct": 0.0,
       "signals": {
         "breakout_52w": true,
         "volume_spike": false,
@@ -644,18 +595,18 @@
     {
       "ticker": "DIM.PA",
       "nom": "Sartorius Stedim Biotech",
-      "date": "2026-12-28",
-      "close": 236.8,
-      "ema20": 230.758,
-      "ema50": 224.476,
-      "ema200": 202.842,
-      "rsi14": 61.6,
-      "atr14": 4.603,
-      "atr_pct": 1.94,
+      "date": "2026-12-29",
+      "close": 236.6,
+      "ema20": 231.314,
+      "ema50": 224.951,
+      "ema200": 203.178,
+      "rsi14": 61.2,
+      "atr14": 4.446,
+      "atr_pct": 1.88,
       "atr_rising": false,
-      "vol_ratio": 0.47,
+      "vol_ratio": 0.53,
       "high_52w": 239.0,
-      "dist_52w_pct": -0.92,
+      "dist_52w_pct": -1.0,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -691,118 +642,20 @@
       "zones_count": 15
     },
     {
-      "ticker": "AM.PA",
-      "nom": "Dassault Aviation",
-      "date": "2026-12-28",
-      "close": 371.4,
-      "ema20": 347.933,
-      "ema50": 326.703,
-      "ema200": 306.004,
-      "rsi14": 78.2,
-      "atr14": 7.416,
-      "atr_pct": 2.0,
-      "atr_rising": true,
-      "vol_ratio": 0.37,
-      "high_52w": 373.6,
-      "dist_52w_pct": -0.59,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 73.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-12-18",
-          "low": 347.8,
-          "high": 354.6,
-          "close": 351.6,
-          "vol_ratio": 2.36
-        },
-        {
-          "date": "2026-03-20",
-          "low": 320.517,
-          "high": 334.675,
-          "close": 320.517,
-          "vol_ratio": 3.31
-        },
-        {
-          "date": "2026-01-19",
-          "low": 314.421,
-          "high": 324.646,
-          "close": 323.467,
-          "vol_ratio": 2.13
-        }
-      ],
-      "zones_count": 20
-    },
-    {
-      "ticker": "AI.PA",
-      "nom": "Air Liquide",
-      "date": "2026-12-28",
-      "close": 186.54,
-      "ema20": 186.262,
-      "ema50": 184.475,
-      "ema200": 172.97,
-      "rsi14": 50.8,
-      "atr14": 2.424,
-      "atr_pct": 1.3,
-      "atr_rising": false,
-      "vol_ratio": 0.38,
-      "high_52w": 196.2,
-      "dist_52w_pct": -4.92,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 70.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-08-31",
-          "low": 169.54,
-          "high": 171.48,
-          "close": 169.54,
-          "vol_ratio": 2.49
-        },
-        {
-          "date": "2026-06-19",
-          "low": 164.16,
-          "high": 168.2,
-          "close": 164.16,
-          "vol_ratio": 2.14
-        },
-        {
-          "date": "2026-05-29",
-          "low": 161.891,
-          "high": 166.364,
-          "close": 161.891,
-          "vol_ratio": 2.75
-        }
-      ],
-      "zones_count": 14
-    },
-    {
       "ticker": "AIR.PA",
       "nom": "Airbus",
-      "date": "2026-12-28",
-      "close": 209.4,
-      "ema20": 202.712,
-      "ema50": 199.802,
-      "ema200": 194.221,
-      "rsi14": 61.6,
-      "atr14": 4.627,
-      "atr_pct": 2.21,
+      "date": "2026-12-29",
+      "close": 208.95,
+      "ema20": 203.306,
+      "ema50": 200.161,
+      "ema200": 194.368,
+      "rsi14": 60.8,
+      "atr14": 4.486,
+      "atr_pct": 2.15,
       "atr_rising": false,
-      "vol_ratio": 0.51,
+      "vol_ratio": 0.52,
       "high_52w": 217.285,
-      "dist_52w_pct": -3.63,
+      "dist_52w_pct": -3.84,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -840,18 +693,18 @@
     {
       "ticker": "ENGI.PA",
       "nom": "Engie",
-      "date": "2026-12-28",
-      "close": 26.76,
-      "ema20": 25.986,
-      "ema50": 25.29,
-      "ema200": 24.746,
-      "rsi14": 69.6,
-      "atr14": 0.381,
-      "atr_pct": 1.42,
+      "date": "2026-12-29",
+      "close": 26.56,
+      "ema20": 26.041,
+      "ema50": 25.339,
+      "ema200": 24.764,
+      "rsi14": 64.5,
+      "atr14": 0.374,
+      "atr_pct": 1.41,
       "atr_rising": false,
-      "vol_ratio": 0.41,
+      "vol_ratio": 0.68,
       "high_52w": 28.454,
-      "dist_52w_pct": -5.95,
+      "dist_52w_pct": -6.66,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -870,18 +723,18 @@
           "vol_ratio": 2.33
         },
         {
-          "date": "2026-07-31",
-          "low": 26.6,
-          "high": 27.52,
-          "close": 27.11,
-          "vol_ratio": 2.4
-        },
-        {
           "date": "2026-03-03",
           "low": 25.398,
           "high": 26.864,
           "close": 25.712,
           "vol_ratio": 2.01
+        },
+        {
+          "date": "2026-07-31",
+          "low": 26.6,
+          "high": 27.52,
+          "close": 27.11,
+          "vol_ratio": 2.4
         }
       ],
       "zones_count": 10
@@ -889,18 +742,18 @@
     {
       "ticker": "VIE.PA",
       "nom": "Veolia Environnement",
-      "date": "2026-12-28",
-      "close": 36.11,
-      "ema20": 35.674,
-      "ema50": 34.787,
-      "ema200": 33.445,
-      "rsi14": 59.2,
-      "atr14": 0.502,
-      "atr_pct": 1.39,
+      "date": "2026-12-29",
+      "close": 35.78,
+      "ema20": 35.684,
+      "ema50": 34.826,
+      "ema200": 33.468,
+      "rsi14": 54.3,
+      "atr14": 0.489,
+      "atr_pct": 1.37,
       "atr_rising": false,
-      "vol_ratio": 0.38,
+      "vol_ratio": 0.45,
       "high_52w": 37.66,
-      "dist_52w_pct": -4.12,
+      "dist_52w_pct": -4.99,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -912,18 +765,18 @@
       "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
         {
-          "date": "2026-06-19",
-          "low": 35.84,
-          "high": 36.08,
-          "close": 36.08,
-          "vol_ratio": 2.79
-        },
-        {
           "date": "2026-12-18",
           "low": 35.36,
           "high": 36.02,
           "close": 35.86,
           "vol_ratio": 2.74
+        },
+        {
+          "date": "2026-06-19",
+          "low": 35.84,
+          "high": 36.08,
+          "close": 36.08,
+          "vol_ratio": 2.79
         },
         {
           "date": "2026-11-30",
@@ -936,20 +789,20 @@
       "zones_count": 11
     },
     {
-      "ticker": "SOP.PA",
-      "nom": "Sopra Steria",
-      "date": "2026-12-28",
-      "close": 204.0,
-      "ema20": 197.517,
-      "ema50": 191.633,
-      "ema200": 170.753,
-      "rsi14": 61.8,
-      "atr14": 4.778,
-      "atr_pct": 2.34,
+      "ticker": "PUB.PA",
+      "nom": "Publicis Groupe",
+      "date": "2026-12-29",
+      "close": 105.35,
+      "ema20": 104.179,
+      "ema50": 102.737,
+      "ema200": 94.305,
+      "rsi14": 55.7,
+      "atr14": 1.786,
+      "atr_pct": 1.69,
       "atr_rising": false,
-      "vol_ratio": 0.29,
-      "high_52w": 210.4,
-      "dist_52w_pct": -3.04,
+      "vol_ratio": 0.38,
+      "high_52w": 109.55,
+      "dist_52w_pct": -3.83,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -961,74 +814,172 @@
       "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
         {
-          "date": "2025-06-20",
-          "low": 197.249,
-          "high": 202.272,
-          "close": 197.442,
-          "vol_ratio": 2.44
+          "date": "2026-12-18",
+          "low": 100.65,
+          "high": 102.3,
+          "close": 101.7,
+          "vol_ratio": 4.09
         },
         {
-          "date": "2026-07-29",
-          "low": 188.7,
-          "high": 202.2,
-          "close": 195.6,
-          "vol_ratio": 4.53
+          "date": "2026-09-17",
+          "low": 96.5,
+          "high": 98.04,
+          "close": 97.52,
+          "vol_ratio": 2.13
         },
         {
-          "date": "2026-12-09",
-          "low": 192.5,
-          "high": 198.2,
-          "close": 194.8,
-          "vol_ratio": 2.08
+          "date": "2025-02-28",
+          "low": 87.405,
+          "high": 89.486,
+          "close": 87.921,
+          "vol_ratio": 2.92
+        }
+      ],
+      "zones_count": 14
+    },
+    {
+      "ticker": "IPN.PA",
+      "nom": "Ipsen",
+      "date": "2026-12-29",
+      "close": 175.8,
+      "ema20": 175.131,
+      "ema50": 169.102,
+      "ema200": 157.27,
+      "rsi14": 55.5,
+      "atr14": 3.253,
+      "atr_pct": 1.85,
+      "atr_rising": false,
+      "vol_ratio": 0.64,
+      "high_52w": 183.6,
+      "dist_52w_pct": -4.25,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 70.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-12-18",
+          "low": 172.0,
+          "high": 175.2,
+          "close": 172.8,
+          "vol_ratio": 3.31
+        },
+        {
+          "date": "2026-11-30",
+          "low": 169.5,
+          "high": 172.9,
+          "close": 171.8,
+          "vol_ratio": 2.54
+        },
+        {
+          "date": "2026-07-30",
+          "low": 157.2,
+          "high": 168.7,
+          "close": 157.2,
+          "vol_ratio": 2.12
+        }
+      ],
+      "zones_count": 18
+    },
+    {
+      "ticker": "NK.PA",
+      "nom": "Imerys",
+      "date": "2026-12-29",
+      "close": 25.64,
+      "ema20": 24.985,
+      "ema50": 24.484,
+      "ema200": 23.448,
+      "rsi14": 62.4,
+      "atr14": 0.464,
+      "atr_pct": 1.81,
+      "atr_rising": false,
+      "vol_ratio": 0.83,
+      "high_52w": 27.571,
+      "dist_52w_pct": -7.01,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 70.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-02-03",
+          "low": 25.504,
+          "high": 26.277,
+          "close": 26.103,
+          "vol_ratio": 2.59
+        },
+        {
+          "date": "2026-11-02",
+          "low": 24.68,
+          "high": 25.42,
+          "close": 25.2,
+          "vol_ratio": 2.22
+        },
+        {
+          "date": "2025-07-11",
+          "low": 25.91,
+          "high": 26.934,
+          "close": 25.968,
+          "vol_ratio": 2.36
         }
       ],
       "zones_count": 20
     },
     {
-      "ticker": "DEC.PA",
-      "nom": "JCDecaux",
-      "date": "2026-12-28",
-      "close": 27.34,
-      "ema20": 26.996,
-      "ema50": 26.504,
-      "ema200": 23.053,
-      "rsi14": 56.8,
-      "atr14": 0.497,
-      "atr_pct": 1.82,
+      "ticker": "MF.PA",
+      "nom": "Wendel",
+      "date": "2026-12-29",
+      "close": 86.7,
+      "ema20": 86.736,
+      "ema50": 85.547,
+      "ema200": 82.108,
+      "rsi14": 51.0,
+      "atr14": 1.255,
+      "atr_pct": 1.45,
       "atr_rising": false,
-      "vol_ratio": 0.22,
-      "high_52w": 28.3,
-      "dist_52w_pct": -3.39,
+      "vol_ratio": 1.73,
+      "high_52w": 91.4,
+      "dist_52w_pct": -5.14,
       "signals": {
         "breakout_52w": false,
-        "volume_spike": false,
+        "volume_spike": true,
         "ema_cross": null,
         "near_ema200": false
       },
       "momentum_score": 70.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-12-01",
-          "low": 26.36,
-          "high": 28.04,
-          "close": 26.76,
-          "vol_ratio": 3.43
-        },
-        {
           "date": "2026-11-05",
-          "low": 26.32,
-          "high": 27.44,
-          "close": 26.76,
-          "vol_ratio": 2.42
+          "low": 86.109,
+          "high": 87.468,
+          "close": 87.274,
+          "vol_ratio": 2.15
         },
         {
-          "date": "2026-09-18",
-          "low": 24.38,
-          "high": 25.26,
-          "close": 25.26,
-          "vol_ratio": 4.17
+          "date": "2026-12-18",
+          "low": 84.7,
+          "high": 86.45,
+          "close": 85.85,
+          "vol_ratio": 5.44
+        },
+        {
+          "date": "2026-02-10",
+          "low": 83.513,
+          "high": 85.424,
+          "close": 85.377,
+          "vol_ratio": 2.13
         }
       ],
       "zones_count": 20
@@ -1036,18 +987,18 @@
     {
       "ticker": "GTT.PA",
       "nom": "GTT",
-      "date": "2026-12-28",
-      "close": 205.4,
-      "ema20": 198.21,
-      "ema50": 195.195,
-      "ema200": 191.153,
-      "rsi14": 66.3,
-      "atr14": 3.458,
-      "atr_pct": 1.68,
+      "date": "2026-12-29",
+      "close": 208.2,
+      "ema20": 199.161,
+      "ema50": 195.705,
+      "ema200": 191.323,
+      "rsi14": 69.5,
+      "atr14": 3.468,
+      "atr_pct": 1.67,
       "atr_rising": false,
-      "vol_ratio": 0.49,
+      "vol_ratio": 0.56,
       "high_52w": 222.187,
-      "dist_52w_pct": -7.56,
+      "dist_52w_pct": -6.3,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1085,18 +1036,18 @@
     {
       "ticker": "AF.PA",
       "nom": "Air France-KLM",
-      "date": "2026-12-28",
-      "close": 15.835,
-      "ema20": 15.341,
-      "ema50": 14.188,
-      "ema200": 12.389,
-      "rsi14": 61.9,
-      "atr14": 0.42,
-      "atr_pct": 2.65,
+      "date": "2026-12-29",
+      "close": 15.75,
+      "ema20": 15.38,
+      "ema50": 14.25,
+      "ema200": 12.423,
+      "rsi14": 60.4,
+      "atr14": 0.408,
+      "atr_pct": 2.59,
       "atr_rising": false,
-      "vol_ratio": 0.45,
+      "vol_ratio": 0.54,
       "high_52w": 16.405,
-      "dist_52w_pct": -3.47,
+      "dist_52w_pct": -3.99,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1134,18 +1085,18 @@
     {
       "ticker": "ADP.PA",
       "nom": "Aeroports de Paris",
-      "date": "2026-12-28",
-      "close": 121.5,
-      "ema20": 120.402,
-      "ema50": 117.574,
-      "ema200": 112.366,
-      "rsi14": 56.0,
-      "atr14": 2.258,
-      "atr_pct": 1.86,
+      "date": "2026-12-29",
+      "close": 121.2,
+      "ema20": 120.478,
+      "ema50": 117.716,
+      "ema200": 112.454,
+      "rsi14": 54.9,
+      "atr14": 2.14,
+      "atr_pct": 1.77,
       "atr_rising": false,
-      "vol_ratio": 0.31,
+      "vol_ratio": 0.55,
       "high_52w": 128.9,
-      "dist_52w_pct": -5.74,
+      "dist_52w_pct": -5.97,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1181,69 +1132,20 @@
       "zones_count": 20
     },
     {
-      "ticker": "AC.PA",
-      "nom": "Accor",
-      "date": "2026-12-28",
-      "close": 50.22,
-      "ema20": 49.876,
-      "ema50": 49.115,
-      "ema200": 46.9,
-      "rsi14": 53.4,
-      "atr14": 0.961,
-      "atr_pct": 1.91,
-      "atr_rising": false,
-      "vol_ratio": 0.46,
-      "high_52w": 53.04,
-      "dist_52w_pct": -5.32,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 70.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-02-27",
-          "low": 47.079,
-          "high": 48.244,
-          "close": 47.846,
-          "vol_ratio": 2.24
-        },
-        {
-          "date": "2026-09-02",
-          "low": 45.61,
-          "high": 46.86,
-          "close": 46.46,
-          "vol_ratio": 2.18
-        },
-        {
-          "date": "2026-03-02",
-          "low": 42.737,
-          "high": 44.077,
-          "close": 43.592,
-          "vol_ratio": 2.91
-        }
-      ],
-      "zones_count": 11
-    },
-    {
       "ticker": "SPIE.PA",
       "nom": "Spie",
-      "date": "2026-12-28",
-      "close": 49.14,
-      "ema20": 47.815,
-      "ema50": 46.313,
-      "ema200": 45.85,
-      "rsi14": 66.1,
-      "atr14": 0.829,
-      "atr_pct": 1.69,
+      "date": "2026-12-29",
+      "close": 49.4,
+      "ema20": 47.966,
+      "ema50": 46.434,
+      "ema200": 45.885,
+      "rsi14": 67.6,
+      "atr14": 0.797,
+      "atr_pct": 1.61,
       "atr_rising": false,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.74,
       "high_52w": 53.057,
-      "dist_52w_pct": -7.38,
+      "dist_52w_pct": -6.89,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1254,19 +1156,19 @@
       "phase": "momentum",
       "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
-        {
-          "date": "2026-05-29",
-          "low": 48.481,
-          "high": 49.097,
-          "close": 48.541,
-          "vol_ratio": 2.96
-        },
         {
           "date": "2026-06-19",
           "low": 48.997,
           "high": 50.328,
           "close": 49.275,
           "vol_ratio": 2.55
+        },
+        {
+          "date": "2026-05-29",
+          "low": 48.481,
+          "high": 49.097,
+          "close": 48.541,
+          "vol_ratio": 2.96
         },
         {
           "date": "2026-12-15",
@@ -1279,20 +1181,118 @@
       "zones_count": 20
     },
     {
+      "ticker": "BOL.PA",
+      "nom": "Bollore",
+      "date": "2026-12-29",
+      "close": 4.022,
+      "ema20": 3.905,
+      "ema50": 3.817,
+      "ema200": 3.749,
+      "rsi14": 67.8,
+      "atr14": 0.055,
+      "atr_pct": 1.37,
+      "atr_rising": false,
+      "vol_ratio": 0.64,
+      "high_52w": 4.196,
+      "dist_52w_pct": -4.15,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 70.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-06-26",
+          "low": 3.984,
+          "high": 4.1,
+          "close": 4.1,
+          "vol_ratio": 2.3
+        },
+        {
+          "date": "2026-06-23",
+          "low": 3.91,
+          "high": 4.01,
+          "close": 4.01,
+          "vol_ratio": 3.83
+        },
+        {
+          "date": "2026-06-30",
+          "low": 4.042,
+          "high": 4.13,
+          "close": 4.056,
+          "vol_ratio": 2.18
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "MRN.PA",
+      "nom": "Mersen",
+      "date": "2026-12-29",
+      "close": 41.58,
+      "ema20": 39.141,
+      "ema50": 38.415,
+      "ema200": 35.842,
+      "rsi14": 64.6,
+      "atr14": 1.264,
+      "atr_pct": 3.04,
+      "atr_rising": false,
+      "vol_ratio": 0.67,
+      "high_52w": 44.383,
+      "dist_52w_pct": -6.32,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 70.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-09-23",
+          "low": 40.66,
+          "high": 42.04,
+          "close": 42.04,
+          "vol_ratio": 2.51
+        },
+        {
+          "date": "2026-10-29",
+          "low": 41.7,
+          "high": 43.96,
+          "close": 43.96,
+          "vol_ratio": 2.58
+        },
+        {
+          "date": "2026-09-22",
+          "low": 38.08,
+          "high": 41.34,
+          "close": 41.34,
+          "vol_ratio": 2.37
+        }
+      ],
+      "zones_count": 20
+    },
+    {
       "ticker": "PLNW.PA",
       "nom": "Planisware",
-      "date": "2026-12-28",
-      "close": 26.6,
-      "ema20": 25.559,
-      "ema50": 25.217,
-      "ema200": 22.962,
-      "rsi14": 63.9,
-      "atr14": 0.595,
-      "atr_pct": 2.24,
+      "date": "2026-12-29",
+      "close": 26.65,
+      "ema20": 25.663,
+      "ema50": 25.273,
+      "ema200": 22.999,
+      "rsi14": 64.3,
+      "atr14": 0.581,
+      "atr_pct": 2.18,
       "atr_rising": false,
-      "vol_ratio": 0.37,
+      "vol_ratio": 0.71,
       "high_52w": 28.1,
-      "dist_52w_pct": -5.34,
+      "dist_52w_pct": -5.16,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1330,18 +1330,18 @@
     {
       "ticker": "ARG.PA",
       "nom": "Argan",
-      "date": "2026-12-28",
-      "close": 63.2,
-      "ema20": 60.593,
-      "ema50": 59.261,
-      "ema200": 56.81,
-      "rsi14": 77.4,
-      "atr14": 1.012,
-      "atr_pct": 1.6,
+      "date": "2026-12-29",
+      "close": 63.4,
+      "ema20": 60.861,
+      "ema50": 59.423,
+      "ema200": 56.876,
+      "rsi14": 78.2,
+      "atr14": 0.975,
+      "atr_pct": 1.54,
       "atr_rising": true,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.12,
       "high_52w": 66.085,
-      "dist_52w_pct": -4.36,
+      "dist_52w_pct": -4.06,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1377,20 +1377,69 @@
       "zones_count": 20
     },
     {
+      "ticker": "SAF.PA",
+      "nom": "Safran",
+      "date": "2026-12-29",
+      "close": 331.2,
+      "ema20": 318.317,
+      "ema50": 313.523,
+      "ema200": 313.354,
+      "rsi14": 64.4,
+      "atr14": 6.971,
+      "atr_pct": 2.1,
+      "atr_rising": false,
+      "vol_ratio": 0.65,
+      "high_52w": 366.5,
+      "dist_52w_pct": -9.63,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 65.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-09-18",
+          "low": 321.7,
+          "high": 331.0,
+          "close": 323.0,
+          "vol_ratio": 2.53
+        },
+        {
+          "date": "2026-02-27",
+          "low": 336.222,
+          "high": 343.837,
+          "close": 336.222,
+          "vol_ratio": 2.18
+        },
+        {
+          "date": "2025-12-19",
+          "low": 297.062,
+          "high": 303.886,
+          "close": 302.897,
+          "vol_ratio": 2.23
+        }
+      ],
+      "zones_count": 11
+    },
+    {
       "ticker": "BNP.PA",
       "nom": "BNP Paribas",
-      "date": "2026-12-28",
-      "close": 96.46,
-      "ema20": 93.166,
-      "ema50": 92.86,
-      "ema200": 91.464,
-      "rsi14": 62.9,
-      "atr14": 1.822,
-      "atr_pct": 1.89,
+      "date": "2026-12-29",
+      "close": 96.92,
+      "ema20": 93.524,
+      "ema50": 93.019,
+      "ema200": 91.518,
+      "rsi14": 64.1,
+      "atr14": 1.749,
+      "atr_pct": 1.8,
       "atr_rising": false,
-      "vol_ratio": 0.39,
+      "vol_ratio": 0.61,
       "high_52w": 110.151,
-      "dist_52w_pct": -12.43,
+      "dist_52w_pct": -12.01,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1426,69 +1475,20 @@
       "zones_count": 15
     },
     {
-      "ticker": "BN.PA",
-      "nom": "Danone",
-      "date": "2026-12-28",
-      "close": 67.16,
-      "ema20": 67.055,
-      "ema50": 66.512,
-      "ema200": 66.334,
-      "rsi14": 50.9,
-      "atr14": 1.015,
-      "atr_pct": 1.51,
-      "atr_rising": false,
-      "vol_ratio": 0.3,
-      "high_52w": 75.119,
-      "dist_52w_pct": -10.6,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": true
-      },
-      "momentum_score": 65.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2025-04-07",
-          "low": 64.98,
-          "high": 67.347,
-          "close": 65.13,
-          "vol_ratio": 2.16
-        },
-        {
-          "date": "2026-12-18",
-          "low": 65.42,
-          "high": 66.24,
-          "close": 65.7,
-          "vol_ratio": 2.25
-        },
-        {
-          "date": "2025-02-26",
-          "low": 64.736,
-          "high": 66.84,
-          "close": 64.961,
-          "vol_ratio": 2.04
-        }
-      ],
-      "zones_count": 14
-    },
-    {
       "ticker": "CAP.PA",
       "nom": "Capgemini",
-      "date": "2026-12-28",
-      "close": 130.05,
-      "ema20": 125.954,
-      "ema50": 122.623,
-      "ema200": 114.335,
-      "rsi14": 60.6,
-      "atr14": 3.202,
-      "atr_pct": 2.46,
+      "date": "2026-12-29",
+      "close": 130.8,
+      "ema20": 126.415,
+      "ema50": 122.944,
+      "ema200": 114.499,
+      "rsi14": 61.9,
+      "atr14": 3.113,
+      "atr_pct": 2.38,
       "atr_rising": false,
-      "vol_ratio": 0.48,
+      "vol_ratio": 0.57,
       "high_52w": 147.99,
-      "dist_52w_pct": -12.12,
+      "dist_52w_pct": -11.62,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1500,13 +1500,6 @@
       "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
         {
-          "date": "2025-11-24",
-          "low": 128.129,
-          "high": 132.052,
-          "close": 129.049,
-          "vol_ratio": 2.16
-        },
-        {
           "date": "2025-10-28",
           "low": 125.464,
           "high": 136.025,
@@ -1514,11 +1507,18 @@
           "vol_ratio": 2.25
         },
         {
-          "date": "2026-12-18",
-          "low": 122.95,
-          "high": 128.35,
-          "close": 127.9,
-          "vol_ratio": 2.17
+          "date": "2025-11-24",
+          "low": 128.129,
+          "high": 132.052,
+          "close": 129.049,
+          "vol_ratio": 2.16
+        },
+        {
+          "date": "2025-07-07",
+          "low": 131.955,
+          "high": 138.737,
+          "close": 132.876,
+          "vol_ratio": 2.32
         }
       ],
       "zones_count": 18
@@ -1526,18 +1526,18 @@
     {
       "ticker": "DSY.PA",
       "nom": "Dassault Systemes",
-      "date": "2026-12-28",
-      "close": 23.65,
-      "ema20": 23.296,
-      "ema50": 23.213,
-      "ema200": 22.146,
-      "rsi14": 54.4,
-      "atr14": 0.51,
-      "atr_pct": 2.16,
+      "date": "2026-12-29",
+      "close": 23.82,
+      "ema20": 23.346,
+      "ema50": 23.237,
+      "ema200": 22.162,
+      "rsi14": 56.3,
+      "atr14": 0.49,
+      "atr_pct": 2.06,
       "atr_rising": false,
-      "vol_ratio": 0.37,
+      "vol_ratio": 0.5,
       "high_52w": 26.39,
-      "dist_52w_pct": -10.38,
+      "dist_52w_pct": -9.74,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1573,69 +1573,20 @@
       "zones_count": 19
     },
     {
-      "ticker": "NK.PA",
-      "nom": "Imerys",
-      "date": "2026-12-28",
-      "close": 25.34,
-      "ema20": 24.916,
-      "ema50": 24.437,
-      "ema200": 23.426,
-      "rsi14": 58.7,
-      "atr14": 0.477,
-      "atr_pct": 1.88,
-      "atr_rising": false,
-      "vol_ratio": 0.52,
-      "high_52w": 27.571,
-      "dist_52w_pct": -8.09,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 65.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-11-02",
-          "low": 24.68,
-          "high": 25.42,
-          "close": 25.2,
-          "vol_ratio": 2.22
-        },
-        {
-          "date": "2026-02-03",
-          "low": 25.504,
-          "high": 26.277,
-          "close": 26.103,
-          "vol_ratio": 2.59
-        },
-        {
-          "date": "2026-12-18",
-          "low": 24.4,
-          "high": 24.98,
-          "close": 24.98,
-          "vol_ratio": 2.53
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "TE.PA",
       "nom": "Technip Energies",
-      "date": "2026-12-28",
-      "close": 36.4,
-      "ema20": 35.008,
-      "ema50": 33.833,
-      "ema200": 33.122,
-      "rsi14": 64.9,
-      "atr14": 0.742,
-      "atr_pct": 2.04,
+      "date": "2026-12-29",
+      "close": 36.8,
+      "ema20": 35.178,
+      "ema50": 33.949,
+      "ema200": 33.158,
+      "rsi14": 67.2,
+      "atr14": 0.723,
+      "atr_pct": 1.96,
       "atr_rising": false,
-      "vol_ratio": 0.44,
+      "vol_ratio": 0.58,
       "high_52w": 40.459,
-      "dist_52w_pct": -10.03,
+      "dist_52w_pct": -9.04,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1646,6 +1597,13 @@
       "phase": "momentum",
       "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
+        {
+          "date": "2026-04-30",
+          "low": 35.029,
+          "high": 39.213,
+          "close": 39.213,
+          "vol_ratio": 2.63
+        },
         {
           "date": "2026-02-27",
           "low": 35.632,
@@ -1659,62 +1617,6 @@
           "high": 36.625,
           "close": 36.586,
           "vol_ratio": 2.73
-        },
-        {
-          "date": "2026-04-30",
-          "low": 35.029,
-          "high": 39.213,
-          "close": 39.213,
-          "vol_ratio": 2.63
-        }
-      ],
-      "zones_count": 20
-    },
-    {
-      "ticker": "MRN.PA",
-      "nom": "Mersen",
-      "date": "2026-12-28",
-      "close": 40.58,
-      "ema20": 38.884,
-      "ema50": 38.286,
-      "ema200": 35.785,
-      "rsi14": 60.8,
-      "atr14": 1.272,
-      "atr_pct": 3.14,
-      "atr_rising": false,
-      "vol_ratio": 0.47,
-      "high_52w": 44.383,
-      "dist_52w_pct": -8.57,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 65.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-09-23",
-          "low": 40.66,
-          "high": 42.04,
-          "close": 42.04,
-          "vol_ratio": 2.51
-        },
-        {
-          "date": "2026-09-22",
-          "low": 38.08,
-          "high": 41.34,
-          "close": 41.34,
-          "vol_ratio": 2.37
-        },
-        {
-          "date": "2026-10-29",
-          "low": 41.7,
-          "high": 43.96,
-          "close": 43.96,
-          "vol_ratio": 2.58
         }
       ],
       "zones_count": 20
@@ -1722,18 +1624,18 @@
     {
       "ticker": "CS.PA",
       "nom": "AXA",
-      "date": "2026-12-28",
-      "close": 48.9,
-      "ema20": 47.083,
-      "ema50": 45.893,
-      "ema200": 43.127,
-      "rsi14": 70.4,
-      "atr14": 0.655,
-      "atr_pct": 1.34,
+      "date": "2026-12-29",
+      "close": 48.96,
+      "ema20": 47.262,
+      "ema50": 46.014,
+      "ema200": 43.185,
+      "rsi14": 70.7,
+      "atr14": 0.624,
+      "atr_pct": 1.28,
       "atr_rising": false,
-      "vol_ratio": 0.38,
-      "high_52w": 48.92,
-      "dist_52w_pct": -0.04,
+      "vol_ratio": 0.51,
+      "high_52w": 49.08,
+      "dist_52w_pct": -0.24,
       "signals": {
         "breakout_52w": true,
         "volume_spike": false,
@@ -1771,18 +1673,18 @@
     {
       "ticker": "HO.PA",
       "nom": "Thales",
-      "date": "2026-12-28",
-      "close": 286.2,
-      "ema20": 266.691,
-      "ema50": 251.323,
-      "ema200": 240.678,
-      "rsi14": 77.8,
-      "atr14": 5.888,
-      "atr_pct": 2.06,
+      "date": "2026-12-29",
+      "close": 286.9,
+      "ema20": 268.616,
+      "ema50": 252.719,
+      "ema200": 241.138,
+      "rsi14": 78.2,
+      "atr14": 5.754,
+      "atr_pct": 2.01,
       "atr_rising": false,
-      "vol_ratio": 0.4,
-      "high_52w": 286.7,
-      "dist_52w_pct": -0.17,
+      "vol_ratio": 0.47,
+      "high_52w": 288.5,
+      "dist_52w_pct": -0.55,
       "signals": {
         "breakout_52w": true,
         "volume_spike": false,
@@ -1820,18 +1722,18 @@
     {
       "ticker": "ERF.PA",
       "nom": "Eurofins Scientific",
-      "date": "2026-12-28",
-      "close": 94.32,
-      "ema20": 91.482,
-      "ema50": 87.699,
-      "ema200": 76.304,
-      "rsi14": 71.6,
-      "atr14": 1.37,
-      "atr_pct": 1.45,
+      "date": "2026-12-29",
+      "close": 94.4,
+      "ema20": 91.76,
+      "ema50": 87.962,
+      "ema200": 76.484,
+      "rsi14": 71.8,
+      "atr14": 1.351,
+      "atr_pct": 1.43,
       "atr_rising": false,
-      "vol_ratio": 0.42,
-      "high_52w": 94.64,
-      "dist_52w_pct": -0.34,
+      "vol_ratio": 0.68,
+      "high_52w": 94.88,
+      "dist_52w_pct": -0.51,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -1867,69 +1769,20 @@
       "zones_count": 17
     },
     {
-      "ticker": "LI.PA",
-      "nom": "Klepierre",
-      "date": "2026-12-28",
-      "close": 40.32,
-      "ema20": 39.116,
-      "ema50": 38.13,
-      "ema200": 36.162,
-      "rsi14": 73.4,
-      "atr14": 0.484,
-      "atr_pct": 1.2,
-      "atr_rising": false,
-      "vol_ratio": 0.49,
-      "high_52w": 40.38,
-      "dist_52w_pct": -0.15,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 63.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
-      "zones_top3": [
-        {
-          "date": "2026-11-30",
-          "low": 38.14,
-          "high": 38.42,
-          "close": 38.3,
-          "vol_ratio": 3.58
-        },
-        {
-          "date": "2026-08-31",
-          "low": 37.46,
-          "high": 37.82,
-          "close": 37.46,
-          "vol_ratio": 2.86
-        },
-        {
-          "date": "2026-09-18",
-          "low": 36.54,
-          "high": 36.84,
-          "close": 36.62,
-          "vol_ratio": 2.55
-        }
-      ],
-      "zones_count": 18
-    },
-    {
       "ticker": "SCR.PA",
       "nom": "Scor SE",
-      "date": "2026-12-28",
-      "close": 39.48,
-      "ema20": 37.689,
-      "ema50": 36.195,
-      "ema200": 33.039,
-      "rsi14": 74.4,
-      "atr14": 0.601,
-      "atr_pct": 1.52,
+      "date": "2026-12-29",
+      "close": 39.64,
+      "ema20": 37.874,
+      "ema50": 36.331,
+      "ema200": 33.104,
+      "rsi14": 75.2,
+      "atr14": 0.577,
+      "atr_pct": 1.46,
       "atr_rising": false,
-      "vol_ratio": 0.36,
-      "high_52w": 39.48,
-      "dist_52w_pct": 0.0,
+      "vol_ratio": 0.69,
+      "high_52w": 39.66,
+      "dist_52w_pct": -0.05,
       "signals": {
         "breakout_52w": true,
         "volume_spike": false,
@@ -1937,8 +1790,8 @@
         "near_ema200": false
       },
       "momentum_score": 63.0,
-      "phase": "momentum",
-      "phase_label": "Phase 2 - Momentum haussier",
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
           "date": "2026-12-18",
@@ -1965,22 +1818,71 @@
       "zones_count": 17
     },
     {
-      "ticker": "RUI.PA",
-      "nom": "Rubis",
-      "date": "2026-12-28",
-      "close": 37.14,
-      "ema20": 35.861,
-      "ema50": 34.955,
-      "ema200": 32.814,
-      "rsi14": 70.6,
-      "atr14": 0.552,
-      "atr_pct": 1.48,
+      "ticker": "AM.PA",
+      "nom": "Dassault Aviation",
+      "date": "2026-12-29",
+      "close": 372.4,
+      "ema20": 350.263,
+      "ema50": 328.495,
+      "ema200": 306.664,
+      "rsi14": 78.6,
+      "atr14": 7.258,
+      "atr_pct": 1.95,
       "atr_rising": false,
-      "vol_ratio": 0.67,
-      "high_52w": 37.26,
-      "dist_52w_pct": -0.32,
+      "vol_ratio": 0.54,
+      "high_52w": 374.6,
+      "dist_52w_pct": -0.59,
       "signals": {
         "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 63.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-12-18",
+          "low": 347.8,
+          "high": 354.6,
+          "close": 351.6,
+          "vol_ratio": 2.36
+        },
+        {
+          "date": "2026-03-20",
+          "low": 320.517,
+          "high": 334.675,
+          "close": 320.517,
+          "vol_ratio": 3.31
+        },
+        {
+          "date": "2026-01-19",
+          "low": 314.421,
+          "high": 324.646,
+          "close": 323.467,
+          "vol_ratio": 2.13
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "RUI.PA",
+      "nom": "Rubis",
+      "date": "2026-12-29",
+      "close": 37.42,
+      "ema20": 36.01,
+      "ema50": 35.052,
+      "ema200": 32.86,
+      "rsi14": 72.6,
+      "atr14": 0.541,
+      "atr_pct": 1.44,
+      "atr_rising": false,
+      "vol_ratio": 0.5,
+      "high_52w": 37.54,
+      "dist_52w_pct": -0.32,
+      "signals": {
+        "breakout_52w": true,
         "volume_spike": false,
         "ema_cross": null,
         "near_ema200": false
@@ -2016,20 +1918,20 @@
     {
       "ticker": "ATE.PA",
       "nom": "Alten",
-      "date": "2026-12-28",
-      "close": 98.15,
-      "ema20": 92.885,
-      "ema50": 88.167,
-      "ema200": 76.006,
-      "rsi14": 71.7,
-      "atr14": 2.213,
-      "atr_pct": 2.25,
+      "date": "2026-12-29",
+      "close": 99.5,
+      "ema20": 93.515,
+      "ema50": 88.611,
+      "ema200": 76.24,
+      "rsi14": 74.0,
+      "atr14": 2.172,
+      "atr_pct": 2.18,
       "atr_rising": false,
-      "vol_ratio": 0.75,
-      "high_52w": 99.35,
-      "dist_52w_pct": -1.21,
+      "vol_ratio": 0.67,
+      "high_52w": 99.8,
+      "dist_52w_pct": -0.3,
       "signals": {
-        "breakout_52w": false,
+        "breakout_52w": true,
         "volume_spike": false,
         "ema_cross": null,
         "near_ema200": false
@@ -2065,18 +1967,18 @@
     {
       "ticker": "CARM.PA",
       "nom": "Carmila",
-      "date": "2026-12-28",
-      "close": 17.1,
-      "ema20": 16.371,
-      "ema50": 15.85,
-      "ema200": 15.696,
-      "rsi14": 77.1,
-      "atr14": 0.268,
-      "atr_pct": 1.57,
+      "date": "2026-12-29",
+      "close": 17.18,
+      "ema20": 16.448,
+      "ema50": 15.902,
+      "ema200": 15.711,
+      "rsi14": 78.1,
+      "atr14": 0.263,
+      "atr_pct": 1.53,
       "atr_rising": false,
-      "vol_ratio": 0.49,
+      "vol_ratio": 0.73,
       "high_52w": 17.34,
-      "dist_52w_pct": -1.38,
+      "dist_52w_pct": -0.92,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2114,18 +2016,18 @@
     {
       "ticker": "TFI.PA",
       "nom": "TF1",
-      "date": "2026-12-28",
-      "close": 6.625,
-      "ema20": 6.47,
-      "ema50": 6.384,
-      "ema200": 6.611,
-      "rsi14": 61.1,
-      "atr14": 0.127,
-      "atr_pct": 1.92,
+      "date": "2026-12-29",
+      "close": 6.67,
+      "ema20": 6.489,
+      "ema50": 6.395,
+      "ema200": 6.612,
+      "rsi14": 63.0,
+      "atr14": 0.122,
+      "atr_pct": 1.83,
       "atr_rising": true,
-      "vol_ratio": 0.39,
+      "vol_ratio": 0.47,
       "high_52w": 7.608,
-      "dist_52w_pct": -12.92,
+      "dist_52w_pct": -12.32,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2136,6 +2038,13 @@
       "phase": "accumulation",
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
+        {
+          "date": "2026-12-10",
+          "low": 6.525,
+          "high": 6.875,
+          "close": 6.58,
+          "vol_ratio": 2.83
+        },
         {
           "date": "2026-09-18",
           "low": 6.545,
@@ -2149,35 +2058,28 @@
           "high": 6.854,
           "close": 6.694,
           "vol_ratio": 6.1
-        },
-        {
-          "date": "2026-12-10",
-          "low": 6.525,
-          "high": 6.875,
-          "close": 6.58,
-          "vol_ratio": 2.83
         }
       ],
       "zones_count": 20
     },
     {
-      "ticker": "AYV.PA",
-      "nom": "Ayvens",
-      "date": "2026-12-28",
-      "close": 10.61,
-      "ema20": 10.101,
-      "ema50": 9.904,
-      "ema200": 10.063,
-      "rsi14": 66.8,
-      "atr14": 0.254,
-      "atr_pct": 2.4,
-      "atr_rising": true,
-      "vol_ratio": 0.33,
-      "high_52w": 11.981,
-      "dist_52w_pct": -11.44,
+      "ticker": "BEN.PA",
+      "nom": "Beneteau",
+      "date": "2026-12-29",
+      "close": 5.3,
+      "ema20": 5.167,
+      "ema50": 5.151,
+      "ema200": 5.822,
+      "rsi14": 58.8,
+      "atr14": 0.132,
+      "atr_pct": 2.48,
+      "atr_rising": false,
+      "vol_ratio": 1.74,
+      "high_52w": 8.407,
+      "dist_52w_pct": -36.96,
       "signals": {
         "breakout_52w": false,
-        "volume_spike": false,
+        "volume_spike": true,
         "ema_cross": null,
         "near_ema200": false
       },
@@ -2186,25 +2088,25 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-02-06",
-          "low": 10.152,
-          "high": 10.878,
-          "close": 10.584,
-          "vol_ratio": 3.63
+          "date": "2026-09-25",
+          "low": 5.1,
+          "high": 5.48,
+          "close": 5.15,
+          "vol_ratio": 3.29
         },
         {
-          "date": "2026-02-09",
-          "low": 10.152,
-          "high": 10.519,
-          "close": 10.519,
-          "vol_ratio": 2.02
+          "date": "2026-11-13",
+          "low": 5.09,
+          "high": 5.29,
+          "close": 5.19,
+          "vol_ratio": 2.08
         },
         {
-          "date": "2026-08-31",
-          "low": 10.709,
-          "high": 11.068,
-          "close": 11.068,
-          "vol_ratio": 4.49
+          "date": "2026-09-24",
+          "low": 5.19,
+          "high": 5.65,
+          "close": 5.58,
+          "vol_ratio": 4.33
         }
       ],
       "zones_count": 20
@@ -2212,18 +2114,18 @@
     {
       "ticker": "VCT.PA",
       "nom": "Vicat",
-      "date": "2026-12-28",
-      "close": 65.9,
-      "ema20": 65.078,
-      "ema50": 64.198,
-      "ema200": 63.433,
-      "rsi14": 55.4,
-      "atr14": 1.409,
-      "atr_pct": 2.14,
+      "date": "2026-12-29",
+      "close": 66.1,
+      "ema20": 65.175,
+      "ema50": 64.273,
+      "ema200": 63.459,
+      "rsi14": 56.3,
+      "atr14": 1.351,
+      "atr_pct": 2.04,
       "atr_rising": false,
-      "vol_ratio": 0.23,
+      "vol_ratio": 0.54,
       "high_52w": 79.065,
-      "dist_52w_pct": -16.65,
+      "dist_52w_pct": -16.4,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2242,18 +2144,18 @@
           "vol_ratio": 2.41
         },
         {
-          "date": "2025-11-24",
-          "low": 64.742,
-          "high": 66.29,
-          "close": 65.903,
-          "vol_ratio": 2.08
-        },
-        {
           "date": "2026-02-17",
           "low": 64.355,
           "high": 68.71,
           "close": 68.419,
           "vol_ratio": 2.29
+        },
+        {
+          "date": "2025-11-24",
+          "low": 64.742,
+          "high": 66.29,
+          "close": 65.903,
+          "vol_ratio": 2.08
         }
       ],
       "zones_count": 20
@@ -2261,18 +2163,18 @@
     {
       "ticker": "VU.PA",
       "nom": "VusionGroup",
-      "date": "2026-12-28",
-      "close": 163.0,
-      "ema20": 153.011,
-      "ema50": 145.225,
-      "ema200": 142.232,
-      "rsi14": 63.7,
-      "atr14": 6.575,
-      "atr_pct": 4.03,
+      "date": "2026-12-29",
+      "close": 169.0,
+      "ema20": 154.534,
+      "ema50": 146.157,
+      "ema200": 142.499,
+      "rsi14": 68.0,
+      "atr14": 6.555,
+      "atr_pct": 3.88,
       "atr_rising": false,
-      "vol_ratio": 0.47,
+      "vol_ratio": 0.69,
       "high_52w": 211.075,
-      "dist_52w_pct": -22.78,
+      "dist_52w_pct": -19.93,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2283,6 +2185,13 @@
       "phase": "momentum",
       "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
+        {
+          "date": "2026-01-13",
+          "low": 164.667,
+          "high": 178.877,
+          "close": 164.667,
+          "vol_ratio": 4.79
+        },
         {
           "date": "2026-12-18",
           "low": 153.1,
@@ -2296,13 +2205,6 @@
           "high": 166.455,
           "close": 156.716,
           "vol_ratio": 6.09
-        },
-        {
-          "date": "2026-01-13",
-          "low": 164.667,
-          "high": 178.877,
-          "close": 164.667,
-          "vol_ratio": 4.79
         }
       ],
       "zones_count": 20
@@ -2310,18 +2212,18 @@
     {
       "ticker": "ELIS.PA",
       "nom": "Elis",
-      "date": "2026-12-28",
-      "close": 26.4,
-      "ema20": 25.299,
-      "ema50": 24.466,
-      "ema200": 24.27,
-      "rsi14": 76.5,
-      "atr14": 0.415,
-      "atr_pct": 1.57,
+      "date": "2026-12-29",
+      "close": 26.34,
+      "ema20": 25.398,
+      "ema50": 24.54,
+      "ema200": 24.291,
+      "rsi14": 74.7,
+      "atr14": 0.396,
+      "atr_pct": 1.5,
       "atr_rising": false,
-      "vol_ratio": 0.31,
+      "vol_ratio": 0.45,
       "high_52w": 28.34,
-      "dist_52w_pct": -6.85,
+      "dist_52w_pct": -7.06,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2329,8 +2231,8 @@
         "near_ema200": false
       },
       "momentum_score": 58.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
       "zones_top3": [
         {
           "date": "2026-02-27",
@@ -2357,24 +2259,24 @@
       "zones_count": 20
     },
     {
-      "ticker": "ATO.PA",
-      "nom": "Atos",
-      "date": "2026-12-28",
-      "close": 26.48,
-      "ema20": 24.276,
-      "ema50": 24.018,
-      "ema200": 29.321,
-      "rsi14": 67.0,
-      "atr14": 1.159,
-      "atr_pct": 4.38,
+      "ticker": "OPM.PA",
+      "nom": "OPmobility",
+      "date": "2026-12-29",
+      "close": 10.78,
+      "ema20": 10.07,
+      "ema50": 10.031,
+      "ema200": 11.791,
+      "rsi14": 69.5,
+      "atr14": 0.27,
+      "atr_pct": 2.51,
       "atr_rising": true,
-      "vol_ratio": 0.67,
-      "high_52w": 61.95,
-      "dist_52w_pct": -57.26,
+      "vol_ratio": 0.4,
+      "high_52w": 17.559,
+      "dist_52w_pct": -38.61,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
-        "ema_cross": null,
+        "ema_cross": "golden",
         "near_ema200": false
       },
       "momentum_score": 57.0,
@@ -2382,44 +2284,44 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-09-07",
-          "low": 25.7,
-          "high": 26.7,
-          "close": 26.22,
-          "vol_ratio": 2.44
+          "date": "2025-05-14",
+          "low": 10.297,
+          "high": 10.771,
+          "close": 10.442,
+          "vol_ratio": 2.38
         },
         {
-          "date": "2026-09-02",
-          "low": 26.5,
-          "high": 27.72,
-          "close": 27.06,
-          "vol_ratio": 2.49
+          "date": "2025-06-26",
+          "low": 10.017,
+          "high": 10.5,
+          "close": 10.365,
+          "vol_ratio": 2.41
         },
         {
-          "date": "2026-10-21",
-          "low": 23.38,
-          "high": 26.98,
-          "close": 26.0,
-          "vol_ratio": 2.71
+          "date": "2025-07-09",
+          "low": 10.897,
+          "high": 11.844,
+          "close": 11.844,
+          "vol_ratio": 2.6
         }
       ],
       "zones_count": 20
     },
     {
-      "ticker": "RCO.PA",
-      "nom": "Remy Cointreau",
-      "date": "2026-12-28",
-      "close": 56.3,
-      "ema20": 56.643,
-      "ema50": 54.151,
-      "ema200": 47.539,
-      "rsi14": 50.8,
-      "atr14": 1.35,
-      "atr_pct": 2.4,
+      "ticker": "OR.PA",
+      "nom": "L'Oreal",
+      "date": "2026-12-29",
+      "close": 451.45,
+      "ema20": 453.19,
+      "ema50": 441.393,
+      "ema200": 403.896,
+      "rsi14": 50.4,
+      "atr14": 6.743,
+      "atr_pct": 1.49,
       "atr_rising": false,
-      "vol_ratio": 0.29,
-      "high_52w": 60.8,
-      "dist_52w_pct": -7.4,
+      "vol_ratio": 0.55,
+      "high_52w": 469.55,
+      "dist_52w_pct": -3.85,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2431,93 +2333,93 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-11-25",
-          "low": 53.8,
-          "high": 58.85,
-          "close": 58.15,
-          "vol_ratio": 4.13
-        },
-        {
-          "date": "2025-07-25",
-          "low": 56.159,
-          "high": 59.855,
-          "close": 59.855,
-          "vol_ratio": 2.09
-        },
-        {
-          "date": "2026-10-15",
-          "low": 47.56,
-          "high": 49.4,
-          "close": 49.28,
-          "vol_ratio": 2.32
-        }
-      ],
-      "zones_count": 20
-    },
-    {
-      "ticker": "MF.PA",
-      "nom": "Wendel",
-      "date": "2026-12-28",
-      "close": 86.65,
-      "ema20": 86.74,
-      "ema50": 85.5,
-      "ema200": 82.061,
-      "rsi14": 50.7,
-      "atr14": 1.298,
-      "atr_pct": 1.5,
-      "atr_rising": false,
-      "vol_ratio": 0.43,
-      "high_52w": 91.4,
-      "dist_52w_pct": -5.2,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 55.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-11-05",
-          "low": 86.109,
-          "high": 87.468,
-          "close": 87.274,
+          "date": "2026-10-30",
+          "low": 427.225,
+          "high": 436.95,
+          "close": 436.95,
           "vol_ratio": 2.15
         },
         {
-          "date": "2026-12-18",
-          "low": 84.7,
-          "high": 86.45,
-          "close": 85.85,
-          "vol_ratio": 5.44
+          "date": "2026-10-23",
+          "low": 424.3,
+          "high": 438.65,
+          "close": 436.3,
+          "vol_ratio": 2.69
         },
         {
-          "date": "2026-02-10",
-          "low": 83.513,
-          "high": 85.424,
-          "close": 85.377,
-          "vol_ratio": 2.13
+          "date": "2026-05-29",
+          "low": 382.55,
+          "high": 394.5,
+          "close": 382.55,
+          "vol_ratio": 3.24
         }
       ],
-      "zones_count": 20
+      "zones_count": 12
+    },
+    {
+      "ticker": "AC.PA",
+      "nom": "Accor",
+      "date": "2026-12-29",
+      "close": 49.87,
+      "ema20": 49.876,
+      "ema50": 49.145,
+      "ema200": 46.93,
+      "rsi14": 50.9,
+      "atr14": 0.931,
+      "atr_pct": 1.87,
+      "atr_rising": false,
+      "vol_ratio": 0.66,
+      "high_52w": 53.04,
+      "dist_52w_pct": -5.98,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 55.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-02-27",
+          "low": 47.079,
+          "high": 48.244,
+          "close": 47.846,
+          "vol_ratio": 2.24
+        },
+        {
+          "date": "2026-09-02",
+          "low": 45.61,
+          "high": 46.86,
+          "close": 46.46,
+          "vol_ratio": 2.18
+        },
+        {
+          "date": "2026-03-02",
+          "low": 42.737,
+          "high": 44.077,
+          "close": 43.592,
+          "vol_ratio": 2.91
+        }
+      ],
+      "zones_count": 11
     },
     {
       "ticker": "RBT.PA",
       "nom": "Robertet",
-      "date": "2026-12-28",
-      "close": 832.0,
-      "ema20": 833.16,
-      "ema50": 820.826,
-      "ema200": 807.233,
-      "rsi14": 50.8,
-      "atr14": 13.62,
-      "atr_pct": 1.64,
+      "date": "2026-12-29",
+      "close": 833.0,
+      "ema20": 833.145,
+      "ema50": 821.303,
+      "ema200": 807.49,
+      "rsi14": 51.4,
+      "atr14": 13.147,
+      "atr_pct": 1.58,
       "atr_rising": false,
-      "vol_ratio": 0.44,
+      "vol_ratio": 0.41,
       "high_52w": 899.574,
-      "dist_52w_pct": -7.51,
+      "dist_52w_pct": -7.4,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2536,86 +2438,135 @@
           "vol_ratio": 3.07
         },
         {
-          "date": "2026-02-04",
-          "low": 823.706,
-          "high": 835.529,
-          "close": 835.529,
-          "vol_ratio": 2.64
-        },
-        {
           "date": "2026-11-12",
           "low": 826.0,
           "high": 845.0,
           "close": 835.0,
           "vol_ratio": 2.01
+        },
+        {
+          "date": "2026-02-04",
+          "low": 823.706,
+          "high": 835.529,
+          "close": 835.529,
+          "vol_ratio": 2.64
         }
       ],
       "zones_count": 20
     },
     {
-      "ticker": "SAF.PA",
-      "nom": "Safran",
-      "date": "2026-12-28",
-      "close": 330.8,
-      "ema20": 316.961,
-      "ema50": 312.801,
-      "ema200": 313.175,
-      "rsi14": 64.1,
-      "atr14": 7.299,
-      "atr_pct": 2.21,
+      "ticker": "WLN.PA",
+      "nom": "Worldline",
+      "date": "2026-12-29",
+      "close": 12.118,
+      "ema20": 10.782,
+      "ema50": 10.678,
+      "ema200": 12.643,
+      "rsi14": 70.0,
+      "atr14": 0.537,
+      "atr_pct": 4.43,
       "atr_rising": false,
-      "vol_ratio": 0.44,
-      "high_52w": 366.5,
-      "dist_52w_pct": -9.74,
+      "vol_ratio": 1.0,
+      "high_52w": 22.632,
+      "dist_52w_pct": -46.46,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
         "near_ema200": false
       },
-      "momentum_score": 52.0,
+      "momentum_score": 54.0,
       "phase": "accumulation",
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
+          "date": "2026-07-31",
+          "low": 10.84,
+          "high": 12.6,
+          "close": 12.188,
+          "vol_ratio": 3.34
+        },
+        {
+          "date": "2026-10-28",
+          "low": 10.702,
+          "high": 12.198,
+          "close": 10.702,
+          "vol_ratio": 3.76
+        },
+        {
           "date": "2026-09-18",
-          "low": 321.7,
-          "high": 331.0,
-          "close": 323.0,
-          "vol_ratio": 2.53
-        },
-        {
-          "date": "2026-02-27",
-          "low": 336.222,
-          "high": 343.837,
-          "close": 336.222,
-          "vol_ratio": 2.18
-        },
-        {
-          "date": "2025-12-19",
-          "low": 297.062,
-          "high": 303.886,
-          "close": 302.897,
-          "vol_ratio": 2.23
+          "low": 12.5,
+          "high": 13.636,
+          "close": 12.526,
+          "vol_ratio": 2.11
         }
       ],
-      "zones_count": 11
+      "zones_count": 20
+    },
+    {
+      "ticker": "EN.PA",
+      "nom": "Bouygues",
+      "date": "2026-12-29",
+      "close": 48.2,
+      "ema20": 46.364,
+      "ema50": 44.856,
+      "ema200": 44.775,
+      "rsi14": 72.1,
+      "atr14": 0.704,
+      "atr_pct": 1.46,
+      "atr_rising": false,
+      "vol_ratio": 0.44,
+      "high_52w": 53.24,
+      "dist_52w_pct": -9.47,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 53.0,
+      "phase": "momentum",
+      "phase_label": "Phase 2 - Momentum haussier",
+      "zones_top3": [
+        {
+          "date": "2026-02-27",
+          "low": 47.812,
+          "high": 50.978,
+          "close": 50.537,
+          "vol_ratio": 2.41
+        },
+        {
+          "date": "2026-06-19",
+          "low": 49.98,
+          "high": 50.44,
+          "close": 50.32,
+          "vol_ratio": 2.77
+        },
+        {
+          "date": "2026-05-29",
+          "low": 50.18,
+          "high": 51.02,
+          "close": 50.46,
+          "vol_ratio": 4.39
+        }
+      ],
+      "zones_count": 15
     },
     {
       "ticker": "ORA.PA",
       "nom": "Orange",
-      "date": "2026-12-28",
-      "close": 17.21,
-      "ema20": 16.288,
-      "ema50": 15.567,
-      "ema200": 15.287,
-      "rsi14": 80.8,
-      "atr14": 0.27,
-      "atr_pct": 1.57,
+      "date": "2026-12-29",
+      "close": 17.235,
+      "ema20": 16.378,
+      "ema50": 15.633,
+      "ema200": 15.307,
+      "rsi14": 81.0,
+      "atr14": 0.259,
+      "atr_pct": 1.5,
       "atr_rising": false,
-      "vol_ratio": 0.35,
+      "vol_ratio": 0.43,
       "high_52w": 17.977,
-      "dist_52w_pct": -4.26,
+      "dist_52w_pct": -4.13,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2651,20 +2602,69 @@
       "zones_count": 16
     },
     {
+      "ticker": "RNO.PA",
+      "nom": "Renault",
+      "date": "2026-12-29",
+      "close": 28.96,
+      "ema20": 27.843,
+      "ema50": 27.621,
+      "ema200": 28.118,
+      "rsi14": 60.1,
+      "atr14": 0.772,
+      "atr_pct": 2.67,
+      "atr_rising": false,
+      "vol_ratio": 0.61,
+      "high_52w": 33.308,
+      "dist_52w_pct": -13.05,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 52.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-09-18",
+          "low": 27.05,
+          "high": 28.55,
+          "close": 27.41,
+          "vol_ratio": 2.41
+        },
+        {
+          "date": "2026-02-19",
+          "low": 28.81,
+          "high": 31.784,
+          "close": 29.888,
+          "vol_ratio": 2.35
+        },
+        {
+          "date": "2026-01-08",
+          "low": 30.483,
+          "high": 32.1,
+          "close": 31.393,
+          "vol_ratio": 2.14
+        }
+      ],
+      "zones_count": 13
+    },
+    {
       "ticker": "URW.PA",
       "nom": "Unibail-Rodamco-Westfield",
-      "date": "2026-12-28",
-      "close": 96.5,
-      "ema20": 94.606,
-      "ema50": 93.816,
-      "ema200": 94.297,
-      "rsi14": 62.6,
-      "atr14": 1.238,
-      "atr_pct": 1.28,
+      "date": "2026-12-29",
+      "close": 96.58,
+      "ema20": 94.794,
+      "ema50": 93.924,
+      "ema200": 94.32,
+      "rsi14": 62.9,
+      "atr14": 1.199,
+      "atr_pct": 1.24,
       "atr_rising": false,
-      "vol_ratio": 0.94,
+      "vol_ratio": 0.44,
       "high_52w": 106.2,
-      "dist_52w_pct": -9.13,
+      "dist_52w_pct": -9.06,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2700,18 +2700,67 @@
       "zones_count": 20
     },
     {
+      "ticker": "UBI.PA",
+      "nom": "Ubisoft Entertainment",
+      "date": "2026-12-29",
+      "close": 4.685,
+      "ema20": 4.032,
+      "ema50": 4.083,
+      "ema200": 4.898,
+      "rsi14": 68.6,
+      "atr14": 0.306,
+      "atr_pct": 6.54,
+      "atr_rising": true,
+      "vol_ratio": 1.26,
+      "high_52w": 7.122,
+      "dist_52w_pct": -34.22,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 52.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-07-24",
+          "low": 4.478,
+          "high": 4.91,
+          "close": 4.825,
+          "vol_ratio": 2.0
+        },
+        {
+          "date": "2026-01-22",
+          "low": 3.988,
+          "high": 5.338,
+          "close": 3.988,
+          "vol_ratio": 9.59
+        },
+        {
+          "date": "2026-10-22",
+          "low": 4.405,
+          "high": 4.82,
+          "close": 4.632,
+          "vol_ratio": 2.74
+        }
+      ],
+      "zones_count": 20
+    },
+    {
       "ticker": "GFC.PA",
       "nom": "Gecina",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "close": 66.85,
-      "ema20": 64.686,
-      "ema50": 64.494,
-      "ema200": 67.706,
+      "ema20": 64.892,
+      "ema50": 64.586,
+      "ema200": 67.698,
       "rsi14": 66.3,
-      "atr14": 1.02,
-      "atr_pct": 1.53,
+      "atr14": 0.979,
+      "atr_pct": 1.46,
       "atr_rising": false,
-      "vol_ratio": 0.26,
+      "vol_ratio": 0.54,
       "high_52w": 76.945,
       "dist_52w_pct": -13.12,
       "signals": {
@@ -2749,20 +2798,118 @@
       "zones_count": 15
     },
     {
+      "ticker": "ATO.PA",
+      "nom": "Atos",
+      "date": "2026-12-29",
+      "close": 27.8,
+      "ema20": 24.612,
+      "ema50": 24.166,
+      "ema200": 29.306,
+      "rsi14": 72.1,
+      "atr14": 1.193,
+      "atr_pct": 4.29,
+      "atr_rising": true,
+      "vol_ratio": 1.22,
+      "high_52w": 61.95,
+      "dist_52w_pct": -55.13,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 52.0,
+      "phase": "extension",
+      "phase_label": "Phase 3 - Extension",
+      "zones_top3": [
+        {
+          "date": "2026-08-31",
+          "low": 27.92,
+          "high": 28.98,
+          "close": 27.98,
+          "vol_ratio": 2.24
+        },
+        {
+          "date": "2026-09-02",
+          "low": 26.5,
+          "high": 27.72,
+          "close": 27.06,
+          "vol_ratio": 2.49
+        },
+        {
+          "date": "2026-07-21",
+          "low": 28.4,
+          "high": 30.26,
+          "close": 28.62,
+          "vol_ratio": 2.49
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "AYV.PA",
+      "nom": "Ayvens",
+      "date": "2026-12-29",
+      "close": 10.64,
+      "ema20": 10.153,
+      "ema50": 9.932,
+      "ema200": 10.068,
+      "rsi14": 67.4,
+      "atr14": 0.246,
+      "atr_pct": 2.31,
+      "atr_rising": false,
+      "vol_ratio": 0.37,
+      "high_52w": 11.981,
+      "dist_52w_pct": -11.19,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 52.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-02-06",
+          "low": 10.152,
+          "high": 10.878,
+          "close": 10.584,
+          "vol_ratio": 3.63
+        },
+        {
+          "date": "2026-08-31",
+          "low": 10.709,
+          "high": 11.068,
+          "close": 11.068,
+          "vol_ratio": 4.49
+        },
+        {
+          "date": "2026-02-09",
+          "low": 10.152,
+          "high": 10.519,
+          "close": 10.519,
+          "vol_ratio": 2.02
+        }
+      ],
+      "zones_count": 20
+    },
+    {
       "ticker": "TTE.PA",
       "nom": "TotalEnergies",
-      "date": "2026-12-28",
-      "close": 79.66,
-      "ema20": 78.345,
-      "ema50": 78.747,
-      "ema200": 74.161,
-      "rsi14": 54.7,
-      "atr14": 1.477,
-      "atr_pct": 1.85,
+      "date": "2026-12-29",
+      "close": 80.49,
+      "ema20": 78.549,
+      "ema50": 78.815,
+      "ema200": 74.224,
+      "rsi14": 57.6,
+      "atr14": 1.444,
+      "atr_pct": 1.79,
       "atr_rising": false,
-      "vol_ratio": 0.61,
+      "vol_ratio": 0.75,
       "high_52w": 85.94,
-      "dist_52w_pct": -7.31,
+      "dist_52w_pct": -6.34,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2798,69 +2945,69 @@
       "zones_count": 16
     },
     {
-      "ticker": "ML.PA",
-      "nom": "Michelin",
-      "date": "2026-12-28",
-      "close": 33.01,
-      "ema20": 32.38,
-      "ema50": 32.487,
-      "ema200": 32.295,
-      "rsi14": 58.8,
-      "atr14": 0.516,
-      "atr_pct": 1.56,
+      "ticker": "IPS.PA",
+      "nom": "Ipsos",
+      "date": "2026-12-29",
+      "close": 35.46,
+      "ema20": 34.783,
+      "ema50": 35.075,
+      "ema200": 35.399,
+      "rsi14": 56.3,
+      "atr14": 0.652,
+      "atr_pct": 1.84,
       "atr_rising": false,
-      "vol_ratio": 0.24,
-      "high_52w": 35.72,
-      "dist_52w_pct": -7.59,
+      "vol_ratio": 1.11,
+      "high_52w": 42.98,
+      "dist_52w_pct": -17.5,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
-        "near_ema200": false
+        "near_ema200": true
       },
-      "momentum_score": 51.0,
+      "momentum_score": 48.0,
       "phase": "accumulation",
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-09-18",
-          "low": 33.02,
-          "high": 33.56,
-          "close": 33.08,
-          "vol_ratio": 2.68
+          "date": "2025-04-04",
+          "low": 34.218,
+          "high": 36.406,
+          "close": 35.375,
+          "vol_ratio": 2.28
         },
         {
-          "date": "2026-12-18",
-          "low": 31.29,
-          "high": 31.92,
-          "close": 31.88,
-          "vol_ratio": 2.81
+          "date": "2025-08-26",
+          "low": 34.348,
+          "high": 36.252,
+          "close": 34.442,
+          "vol_ratio": 4.52
         },
         {
           "date": "2026-05-29",
-          "low": 31.18,
-          "high": 31.71,
-          "close": 31.51,
-          "vol_ratio": 3.22
+          "low": 35.951,
+          "high": 37.101,
+          "close": 36.573,
+          "vol_ratio": 2.17
         }
       ],
-      "zones_count": 13
+      "zones_count": 20
     },
     {
       "ticker": "BIM.PA",
       "nom": "Biomerieux",
-      "date": "2026-12-28",
-      "close": 96.85,
-      "ema20": 93.666,
-      "ema50": 90.604,
-      "ema200": 86.015,
-      "rsi14": 70.8,
-      "atr14": 1.519,
-      "atr_pct": 1.57,
+      "date": "2026-12-29",
+      "close": 96.8,
+      "ema20": 93.964,
+      "ema50": 90.847,
+      "ema200": 86.122,
+      "rsi14": 70.4,
+      "atr14": 1.454,
+      "atr_pct": 1.5,
       "atr_rising": false,
-      "vol_ratio": 0.25,
+      "vol_ratio": 0.75,
       "high_52w": 114.527,
-      "dist_52w_pct": -15.44,
+      "dist_52w_pct": -15.48,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2896,69 +3043,20 @@
       "zones_count": 18
     },
     {
-      "ticker": "DG.PA",
-      "nom": "Vinci",
-      "date": "2026-12-28",
-      "close": 116.6,
-      "ema20": 116.217,
-      "ema50": 114.711,
-      "ema200": 116.349,
-      "rsi14": 52.7,
-      "atr14": 1.935,
-      "atr_pct": 1.66,
-      "atr_rising": false,
-      "vol_ratio": 0.4,
-      "high_52w": 137.595,
-      "dist_52w_pct": -15.26,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": true
-      },
-      "momentum_score": 47.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-11-30",
-          "low": 115.05,
-          "high": 116.2,
-          "close": 115.05,
-          "vol_ratio": 2.68
-        },
-        {
-          "date": "2025-06-20",
-          "low": 114.844,
-          "high": 116.321,
-          "close": 115.94,
-          "vol_ratio": 2.51
-        },
-        {
-          "date": "2025-12-19",
-          "low": 114.383,
-          "high": 116.017,
-          "close": 115.152,
-          "vol_ratio": 2.24
-        }
-      ],
-      "zones_count": 13
-    },
-    {
       "ticker": "GLE.PA",
       "nom": "Societe Generale",
-      "date": "2026-12-28",
-      "close": 70.46,
-      "ema20": 67.396,
-      "ema50": 66.745,
-      "ema200": 67.637,
-      "rsi14": 63.2,
-      "atr14": 1.734,
-      "atr_pct": 2.46,
+      "date": "2026-12-29",
+      "close": 70.95,
+      "ema20": 67.734,
+      "ema50": 66.91,
+      "ema200": 67.67,
+      "rsi14": 64.5,
+      "atr14": 1.674,
+      "atr_pct": 2.36,
       "atr_rising": false,
-      "vol_ratio": 0.53,
+      "vol_ratio": 0.63,
       "high_52w": 83.86,
-      "dist_52w_pct": -15.98,
+      "dist_52w_pct": -15.4,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -2970,18 +3068,18 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-05-29",
-          "low": 68.632,
-          "high": 70.094,
-          "close": 69.831,
-          "vol_ratio": 2.86
-        },
-        {
           "date": "2026-08-27",
           "low": 69.495,
           "high": 74.596,
           "close": 70.226,
           "vol_ratio": 2.66
+        },
+        {
+          "date": "2026-05-29",
+          "low": 68.632,
+          "high": 70.094,
+          "close": 69.831,
+          "vol_ratio": 2.86
         },
         {
           "date": "2026-09-18",
@@ -2996,18 +3094,18 @@
     {
       "ticker": "LR.PA",
       "nom": "Legrand",
-      "date": "2026-12-28",
-      "close": 138.35,
-      "ema20": 133.831,
-      "ema50": 133.261,
-      "ema200": 135.475,
-      "rsi14": 60.7,
-      "atr14": 3.312,
-      "atr_pct": 2.39,
+      "date": "2026-12-29",
+      "close": 138.5,
+      "ema20": 134.276,
+      "ema50": 133.467,
+      "ema200": 135.505,
+      "rsi14": 61.0,
+      "atr14": 3.165,
+      "atr_pct": 2.29,
       "atr_rising": false,
-      "vol_ratio": 0.27,
+      "vol_ratio": 0.43,
       "high_52w": 164.281,
-      "dist_52w_pct": -15.78,
+      "dist_52w_pct": -15.69,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3045,18 +3143,18 @@
     {
       "ticker": "SGO.PA",
       "nom": "Saint-Gobain",
-      "date": "2026-12-28",
-      "close": 73.36,
-      "ema20": 73.028,
-      "ema50": 72.715,
-      "ema200": 75.131,
-      "rsi14": 51.7,
-      "atr14": 1.529,
-      "atr_pct": 2.08,
+      "date": "2026-12-29",
+      "close": 73.3,
+      "ema20": 73.054,
+      "ema50": 72.738,
+      "ema200": 75.113,
+      "rsi14": 51.4,
+      "atr14": 1.471,
+      "atr_pct": 2.01,
       "atr_rising": false,
-      "vol_ratio": 0.43,
+      "vol_ratio": 0.51,
       "high_52w": 88.582,
-      "dist_52w_pct": -17.18,
+      "dist_52w_pct": -17.25,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3092,118 +3190,20 @@
       "zones_count": 8
     },
     {
-      "ticker": "RNO.PA",
-      "nom": "Renault",
-      "date": "2026-12-28",
-      "close": 28.79,
-      "ema20": 27.726,
-      "ema50": 27.566,
-      "ema200": 28.11,
-      "rsi14": 59.0,
-      "atr14": 0.808,
-      "atr_pct": 2.81,
-      "atr_rising": false,
-      "vol_ratio": 0.45,
-      "high_52w": 34.163,
-      "dist_52w_pct": -15.73,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 47.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-09-18",
-          "low": 27.05,
-          "high": 28.55,
-          "close": 27.41,
-          "vol_ratio": 2.41
-        },
-        {
-          "date": "2026-02-19",
-          "low": 28.81,
-          "high": 31.784,
-          "close": 29.888,
-          "vol_ratio": 2.35
-        },
-        {
-          "date": "2026-01-08",
-          "low": 30.483,
-          "high": 32.1,
-          "close": 31.393,
-          "vol_ratio": 2.14
-        }
-      ],
-      "zones_count": 13
-    },
-    {
-      "ticker": "WLN.PA",
-      "nom": "Worldline",
-      "date": "2026-12-28",
-      "close": 11.726,
-      "ema20": 10.641,
-      "ema50": 10.619,
-      "ema200": 12.649,
-      "rsi14": 66.6,
-      "atr14": 0.547,
-      "atr_pct": 4.66,
-      "atr_rising": false,
-      "vol_ratio": 0.61,
-      "high_52w": 22.632,
-      "dist_52w_pct": -48.19,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": "golden",
-        "near_ema200": false
-      },
-      "momentum_score": 47.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-07-31",
-          "low": 10.84,
-          "high": 12.6,
-          "close": 12.188,
-          "vol_ratio": 3.34
-        },
-        {
-          "date": "2026-10-28",
-          "low": 10.702,
-          "high": 12.198,
-          "close": 10.702,
-          "vol_ratio": 3.76
-        },
-        {
-          "date": "2026-04-07",
-          "low": 9.928,
-          "high": 12.0,
-          "close": 9.96,
-          "vol_ratio": 2.8
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "FGR.PA",
       "nom": "Eiffage",
-      "date": "2026-12-28",
-      "close": 113.25,
-      "ema20": 110.995,
-      "ema50": 109.143,
-      "ema200": 113.549,
-      "rsi14": 60.3,
-      "atr14": 1.868,
-      "atr_pct": 1.65,
+      "date": "2026-12-29",
+      "close": 112.8,
+      "ema20": 111.167,
+      "ema50": 109.286,
+      "ema200": 113.542,
+      "rsi14": 58.5,
+      "atr14": 1.802,
+      "atr_pct": 1.6,
       "atr_rising": false,
-      "vol_ratio": 0.32,
+      "vol_ratio": 0.5,
       "high_52w": 142.02,
-      "dist_52w_pct": -20.26,
+      "dist_52w_pct": -20.57,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3241,18 +3241,18 @@
     {
       "ticker": "VIV.PA",
       "nom": "Vivendi",
-      "date": "2026-12-28",
-      "close": 1.704,
-      "ema20": 1.659,
-      "ema50": 1.63,
-      "ema200": 1.825,
-      "rsi14": 60.2,
-      "atr14": 0.04,
-      "atr_pct": 2.37,
+      "date": "2026-12-29",
+      "close": 1.719,
+      "ema20": 1.665,
+      "ema50": 1.633,
+      "ema200": 1.824,
+      "rsi14": 62.3,
+      "atr14": 0.039,
+      "atr_pct": 2.28,
       "atr_rising": false,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.78,
       "high_52w": 2.468,
-      "dist_52w_pct": -30.96,
+      "dist_52w_pct": -30.35,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3290,18 +3290,18 @@
     {
       "ticker": "COV.PA",
       "nom": "Covivio",
-      "date": "2026-12-28",
-      "close": 46.74,
-      "ema20": 45.188,
-      "ema50": 44.997,
-      "ema200": 47.987,
-      "rsi14": 68.4,
-      "atr14": 0.785,
-      "atr_pct": 1.68,
+      "date": "2026-12-29",
+      "close": 46.84,
+      "ema20": 45.345,
+      "ema50": 45.07,
+      "ema200": 47.976,
+      "rsi14": 69.1,
+      "atr14": 0.75,
+      "atr_pct": 1.6,
       "atr_rising": false,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.39,
       "high_52w": 58.605,
-      "dist_52w_pct": -20.25,
+      "dist_52w_pct": -20.07,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3339,18 +3339,18 @@
     {
       "ticker": "MERY.PA",
       "nom": "Mercialys",
-      "date": "2026-12-28",
-      "close": 10.3,
-      "ema20": 10.137,
-      "ema50": 10.082,
-      "ema200": 10.489,
-      "rsi14": 59.0,
-      "atr14": 0.168,
-      "atr_pct": 1.63,
+      "date": "2026-12-29",
+      "close": 10.36,
+      "ema20": 10.158,
+      "ema50": 10.093,
+      "ema200": 10.488,
+      "rsi14": 61.2,
+      "atr14": 0.165,
+      "atr_pct": 1.59,
       "atr_rising": false,
-      "vol_ratio": 0.44,
+      "vol_ratio": 0.54,
       "high_52w": 12.38,
-      "dist_52w_pct": -16.8,
+      "dist_52w_pct": -16.32,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3386,69 +3386,118 @@
       "zones_count": 11
     },
     {
-      "ticker": "BEN.PA",
-      "nom": "Beneteau",
-      "date": "2026-12-28",
-      "close": 5.23,
-      "ema20": 5.153,
-      "ema50": 5.145,
-      "ema200": 5.827,
-      "rsi14": 55.3,
-      "atr14": 0.133,
-      "atr_pct": 2.55,
+      "ticker": "VRLA.PA",
+      "nom": "Verallia",
+      "date": "2026-12-29",
+      "close": 18.78,
+      "ema20": 18.615,
+      "ema50": 18.421,
+      "ema200": 19.032,
+      "rsi14": 53.9,
+      "atr14": 0.471,
+      "atr_pct": 2.51,
       "atr_rising": false,
-      "vol_ratio": 0.49,
-      "high_52w": 8.407,
-      "dist_52w_pct": -37.79,
+      "vol_ratio": 0.6,
+      "high_52w": 22.499,
+      "dist_52w_pct": -16.53,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
-        "near_ema200": false
+        "near_ema200": true
       },
       "momentum_score": 47.0,
       "phase": "accumulation",
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-11-13",
-          "low": 5.09,
-          "high": 5.29,
-          "close": 5.19,
-          "vol_ratio": 2.08
+          "date": "2026-09-18",
+          "low": 18.58,
+          "high": 19.2,
+          "close": 18.86,
+          "vol_ratio": 7.04
         },
         {
-          "date": "2026-09-25",
-          "low": 5.1,
-          "high": 5.48,
-          "close": 5.15,
-          "vol_ratio": 3.29
+          "date": "2026-02-25",
+          "low": 17.954,
+          "high": 19.266,
+          "close": 18.591,
+          "vol_ratio": 3.71
         },
         {
-          "date": "2026-09-28",
-          "low": 4.94,
-          "high": 5.29,
-          "close": 4.96,
-          "vol_ratio": 2.3
+          "date": "2026-12-18",
+          "low": 18.24,
+          "high": 18.97,
+          "close": 18.34,
+          "vol_ratio": 5.09
         }
       ],
       "zones_count": 20
     },
     {
-      "ticker": "SK.PA",
-      "nom": "SEB",
-      "date": "2026-12-28",
-      "close": 54.2,
-      "ema20": 53.215,
-      "ema50": 53.883,
-      "ema200": 53.811,
-      "rsi14": 55.3,
-      "atr14": 1.211,
-      "atr_pct": 2.23,
+      "ticker": "DBG.PA",
+      "nom": "Derichebourg",
+      "date": "2026-12-29",
+      "close": 8.37,
+      "ema20": 8.063,
+      "ema50": 8.049,
+      "ema200": 8.31,
+      "rsi14": 61.0,
+      "atr14": 0.239,
+      "atr_pct": 2.85,
       "atr_rising": false,
-      "vol_ratio": 0.59,
-      "high_52w": 62.1,
-      "dist_52w_pct": -12.72,
+      "vol_ratio": 0.39,
+      "high_52w": 11.0,
+      "dist_52w_pct": -23.91,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": "golden",
+        "near_ema200": true
+      },
+      "momentum_score": 47.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-12-09",
+          "low": 8.06,
+          "high": 8.28,
+          "close": 8.145,
+          "vol_ratio": 2.02
+        },
+        {
+          "date": "2026-12-07",
+          "low": 8.36,
+          "high": 8.845,
+          "close": 8.375,
+          "vol_ratio": 2.28
+        },
+        {
+          "date": "2026-12-04",
+          "low": 8.265,
+          "high": 9.0,
+          "close": 8.335,
+          "vol_ratio": 3.95
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "ML.PA",
+      "nom": "Michelin",
+      "date": "2026-12-29",
+      "close": 32.81,
+      "ema20": 32.421,
+      "ema50": 32.499,
+      "ema200": 32.3,
+      "rsi14": 55.8,
+      "atr14": 0.499,
+      "atr_pct": 1.52,
+      "atr_rising": false,
+      "vol_ratio": 0.61,
+      "high_52w": 35.72,
+      "dist_52w_pct": -8.15,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3460,6 +3509,62 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
+          "date": "2026-09-18",
+          "low": 33.02,
+          "high": 33.56,
+          "close": 33.08,
+          "vol_ratio": 2.68
+        },
+        {
+          "date": "2026-12-18",
+          "low": 31.29,
+          "high": 31.92,
+          "close": 31.88,
+          "vol_ratio": 2.81
+        },
+        {
+          "date": "2026-05-29",
+          "low": 31.18,
+          "high": 31.71,
+          "close": 31.51,
+          "vol_ratio": 3.22
+        }
+      ],
+      "zones_count": 13
+    },
+    {
+      "ticker": "SK.PA",
+      "nom": "SEB",
+      "date": "2026-12-29",
+      "close": 55.0,
+      "ema20": 53.385,
+      "ema50": 53.927,
+      "ema200": 53.823,
+      "rsi14": 59.3,
+      "atr14": 1.21,
+      "atr_pct": 2.2,
+      "atr_rising": false,
+      "vol_ratio": 0.95,
+      "high_52w": 62.1,
+      "dist_52w_pct": -11.43,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 46.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-09-18",
+          "low": 54.6,
+          "high": 56.4,
+          "close": 56.4,
+          "vol_ratio": 3.97
+        },
+        {
           "date": "2026-07-23",
           "low": 51.6,
           "high": 57.1,
@@ -3467,37 +3572,30 @@
           "vol_ratio": 3.37
         },
         {
-          "date": "2026-12-18",
-          "low": 52.3,
-          "high": 53.6,
-          "close": 53.3,
-          "vol_ratio": 3.63
-        },
-        {
-          "date": "2026-09-18",
-          "low": 54.6,
-          "high": 56.4,
-          "close": 56.4,
-          "vol_ratio": 3.97
+          "date": "2026-07-28",
+          "low": 54.2,
+          "high": 57.55,
+          "close": 57.55,
+          "vol_ratio": 2.04
         }
       ],
       "zones_count": 20
     },
     {
-      "ticker": "UBI.PA",
-      "nom": "Ubisoft Entertainment",
-      "date": "2026-12-28",
-      "close": 4.517,
-      "ema20": 3.963,
-      "ema50": 4.059,
-      "ema200": 4.9,
-      "rsi14": 65.8,
-      "atr14": 0.298,
-      "atr_pct": 6.59,
-      "atr_rising": true,
-      "vol_ratio": 0.73,
-      "high_52w": 7.122,
-      "dist_52w_pct": -36.58,
+      "ticker": "AI.PA",
+      "nom": "Air Liquide",
+      "date": "2026-12-29",
+      "close": 186.0,
+      "ema20": 186.237,
+      "ema50": 184.535,
+      "ema200": 173.1,
+      "rsi14": 49.0,
+      "atr14": 2.313,
+      "atr_pct": 1.24,
+      "atr_rising": false,
+      "vol_ratio": 0.51,
+      "high_52w": 196.2,
+      "dist_52w_pct": -5.2,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3509,44 +3607,44 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-01-27",
-          "low": 4.242,
-          "high": 4.73,
-          "close": 4.277,
-          "vol_ratio": 2.12
+          "date": "2026-08-31",
+          "low": 169.54,
+          "high": 171.48,
+          "close": 169.54,
+          "vol_ratio": 2.49
         },
         {
-          "date": "2026-10-22",
-          "low": 4.405,
-          "high": 4.82,
-          "close": 4.632,
-          "vol_ratio": 2.74
+          "date": "2026-06-19",
+          "low": 164.16,
+          "high": 168.2,
+          "close": 164.16,
+          "vol_ratio": 2.14
         },
         {
-          "date": "2026-01-22",
-          "low": 3.988,
-          "high": 5.338,
-          "close": 3.988,
-          "vol_ratio": 9.59
+          "date": "2026-05-29",
+          "low": 161.891,
+          "high": 166.364,
+          "close": 161.891,
+          "vol_ratio": 2.75
         }
       ],
-      "zones_count": 20
+      "zones_count": 14
     },
     {
-      "ticker": "NXI.PA",
-      "nom": "Nexity",
-      "date": "2026-12-28",
-      "close": 4.936,
-      "ema20": 4.829,
-      "ema50": 4.84,
-      "ema200": 6.26,
-      "rsi14": 53.6,
-      "atr14": 0.247,
-      "atr_pct": 5.0,
-      "atr_rising": true,
-      "vol_ratio": 0.85,
-      "high_52w": 10.22,
-      "dist_52w_pct": -51.7,
+      "ticker": "RCO.PA",
+      "nom": "Remy Cointreau",
+      "date": "2026-12-29",
+      "close": 56.15,
+      "ema20": 56.596,
+      "ema50": 54.229,
+      "ema200": 47.625,
+      "rsi14": 50.0,
+      "atr14": 1.286,
+      "atr_pct": 2.29,
+      "atr_rising": false,
+      "vol_ratio": 0.48,
+      "high_52w": 60.8,
+      "dist_52w_pct": -7.65,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3554,8 +3652,57 @@
         "near_ema200": false
       },
       "momentum_score": 45.0,
-      "phase": "distribution",
-      "phase_label": "Phase 4 - Distribution / faiblesse",
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-11-25",
+          "low": 53.8,
+          "high": 58.85,
+          "close": 58.15,
+          "vol_ratio": 4.13
+        },
+        {
+          "date": "2025-07-25",
+          "low": 56.159,
+          "high": 59.855,
+          "close": 59.855,
+          "vol_ratio": 2.09
+        },
+        {
+          "date": "2026-10-15",
+          "low": 47.56,
+          "high": 49.4,
+          "close": 49.28,
+          "vol_ratio": 2.32
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "NXI.PA",
+      "nom": "Nexity",
+      "date": "2026-12-29",
+      "close": 4.952,
+      "ema20": 4.841,
+      "ema50": 4.845,
+      "ema200": 6.247,
+      "rsi14": 54.0,
+      "atr14": 0.235,
+      "atr_pct": 4.74,
+      "atr_rising": true,
+      "vol_ratio": 0.33,
+      "high_52w": 10.22,
+      "dist_52w_pct": -51.55,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 45.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
           "date": "2026-12-23",
@@ -3582,20 +3729,20 @@
       "zones_count": 20
     },
     {
-      "ticker": "VRLA.PA",
-      "nom": "Verallia",
-      "date": "2026-12-28",
-      "close": 18.59,
-      "ema20": 18.597,
-      "ema50": 18.406,
-      "ema200": 19.034,
-      "rsi14": 51.0,
-      "atr14": 0.479,
-      "atr_pct": 2.58,
-      "atr_rising": true,
-      "vol_ratio": 0.87,
-      "high_52w": 22.499,
-      "dist_52w_pct": -17.37,
+      "ticker": "VLA.PA",
+      "nom": "Valneva SE",
+      "date": "2026-12-29",
+      "close": 2.339,
+      "ema20": 2.309,
+      "ema50": 2.4,
+      "ema200": 2.674,
+      "rsi14": 50.5,
+      "atr14": 0.084,
+      "atr_pct": 3.6,
+      "atr_rising": false,
+      "vol_ratio": 1.05,
+      "high_52w": 5.15,
+      "dist_52w_pct": -54.58,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3607,25 +3754,74 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-12-18",
-          "low": 18.24,
-          "high": 18.97,
-          "close": 18.34,
-          "vol_ratio": 5.09
+          "date": "2026-11-25",
+          "low": 2.195,
+          "high": 2.5,
+          "close": 2.32,
+          "vol_ratio": 2.8
         },
         {
-          "date": "2026-02-25",
-          "low": 17.954,
-          "high": 19.266,
-          "close": 18.591,
-          "vol_ratio": 3.71
+          "date": "2026-08-11",
+          "low": 2.379,
+          "high": 2.559,
+          "close": 2.48,
+          "vol_ratio": 4.58
         },
         {
-          "date": "2026-07-29",
-          "low": 17.91,
-          "high": 18.89,
-          "close": 18.57,
-          "vol_ratio": 4.87
+          "date": "2026-10-08",
+          "low": 2.418,
+          "high": 2.526,
+          "close": 2.485,
+          "vol_ratio": 2.34
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "ADOC.PA",
+      "nom": "Adocia",
+      "date": "2026-12-29",
+      "close": 3.16,
+      "ema20": 3.129,
+      "ema50": 3.192,
+      "ema200": 3.936,
+      "rsi14": 50.2,
+      "atr14": 0.22,
+      "atr_pct": 6.95,
+      "atr_rising": false,
+      "vol_ratio": 1.14,
+      "high_52w": 7.45,
+      "dist_52w_pct": -57.58,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 42.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-12-17",
+          "low": 2.926,
+          "high": 3.378,
+          "close": 2.926,
+          "vol_ratio": 2.41
+        },
+        {
+          "date": "2026-10-30",
+          "low": 3.028,
+          "high": 3.384,
+          "close": 3.028,
+          "vol_ratio": 2.6
+        },
+        {
+          "date": "2026-10-29",
+          "low": 3.026,
+          "high": 3.45,
+          "close": 3.06,
+          "vol_ratio": 2.14
         }
       ],
       "zones_count": 20
@@ -3633,18 +3829,18 @@
     {
       "ticker": "EDEN.PA",
       "nom": "Edenred",
-      "date": "2026-12-28",
-      "close": 25.57,
-      "ema20": 25.088,
-      "ema50": 25.469,
-      "ema200": 24.627,
-      "rsi14": 57.0,
-      "atr14": 0.522,
-      "atr_pct": 2.04,
+      "date": "2026-12-29",
+      "close": 25.62,
+      "ema20": 25.139,
+      "ema50": 25.475,
+      "ema200": 24.637,
+      "rsi14": 57.7,
+      "atr14": 0.504,
+      "atr_pct": 1.97,
       "atr_rising": false,
-      "vol_ratio": 0.49,
+      "vol_ratio": 0.62,
       "high_52w": 30.85,
-      "dist_52w_pct": -17.12,
+      "dist_52w_pct": -16.95,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3682,18 +3878,18 @@
     {
       "ticker": "STMPA.PA",
       "nom": "STMicroelectronics",
-      "date": "2026-12-28",
-      "close": 41.98,
-      "ema20": 40.538,
-      "ema50": 40.872,
-      "ema200": 41.907,
-      "rsi14": 55.6,
-      "atr14": 1.793,
-      "atr_pct": 4.27,
+      "date": "2026-12-29",
+      "close": 42.1,
+      "ema20": 40.686,
+      "ema50": 40.92,
+      "ema200": 41.909,
+      "rsi14": 56.0,
+      "atr14": 1.724,
+      "atr_pct": 4.09,
       "atr_rising": false,
-      "vol_ratio": 0.62,
+      "vol_ratio": 0.52,
       "high_52w": 70.537,
-      "dist_52w_pct": -40.48,
+      "dist_52w_pct": -40.31,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3729,69 +3925,20 @@
       "zones_count": 14
     },
     {
-      "ticker": "DBG.PA",
-      "nom": "Derichebourg",
-      "date": "2026-12-28",
-      "close": 8.32,
-      "ema20": 8.03,
-      "ema50": 8.036,
-      "ema200": 8.309,
-      "rsi14": 59.8,
-      "atr14": 0.251,
-      "atr_pct": 3.02,
-      "atr_rising": false,
-      "vol_ratio": 0.39,
-      "high_52w": 11.0,
-      "dist_52w_pct": -24.36,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": true
-      },
-      "momentum_score": 41.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-12-09",
-          "low": 8.06,
-          "high": 8.28,
-          "close": 8.145,
-          "vol_ratio": 2.02
-        },
-        {
-          "date": "2026-12-07",
-          "low": 8.36,
-          "high": 8.845,
-          "close": 8.375,
-          "vol_ratio": 2.28
-        },
-        {
-          "date": "2026-12-04",
-          "low": 8.265,
-          "high": 9.0,
-          "close": 8.335,
-          "vol_ratio": 3.95
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "SOI.PA",
       "nom": "Soitec",
-      "date": "2026-12-28",
-      "close": 110.3,
-      "ema20": 107.559,
-      "ema50": 110.798,
-      "ema200": 106.735,
-      "rsi14": 52.5,
-      "atr14": 6.976,
-      "atr_pct": 6.33,
+      "date": "2026-12-29",
+      "close": 110.4,
+      "ema20": 107.83,
+      "ema50": 110.782,
+      "ema200": 106.771,
+      "rsi14": 52.6,
+      "atr14": 6.714,
+      "atr_pct": 6.08,
       "atr_rising": false,
-      "vol_ratio": 0.65,
+      "vol_ratio": 0.56,
       "high_52w": 200.5,
-      "dist_52w_pct": -44.99,
+      "dist_52w_pct": -44.94,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3827,69 +3974,118 @@
       "zones_count": 20
     },
     {
-      "ticker": "EN.PA",
-      "nom": "Bouygues",
-      "date": "2026-12-28",
-      "close": 48.26,
-      "ema20": 46.171,
-      "ema50": 44.72,
-      "ema200": 44.741,
-      "rsi14": 72.9,
-      "atr14": 0.739,
+      "ticker": "BN.PA",
+      "nom": "Danone",
+      "date": "2026-12-29",
+      "close": 66.2,
+      "ema20": 66.973,
+      "ema50": 66.5,
+      "ema200": 66.333,
+      "rsi14": 44.8,
+      "atr14": 1.015,
       "atr_pct": 1.53,
       "atr_rising": false,
-      "vol_ratio": 0.31,
-      "high_52w": 53.24,
-      "dist_52w_pct": -9.35,
+      "vol_ratio": 0.55,
+      "high_52w": 75.119,
+      "dist_52w_pct": -11.87,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
-        "near_ema200": false
+        "near_ema200": true
+      },
+      "momentum_score": 40.0,
+      "phase": "distribution",
+      "phase_label": "Phase 4 - Distribution / faiblesse",
+      "zones_top3": [
+        {
+          "date": "2025-04-07",
+          "low": 64.98,
+          "high": 67.347,
+          "close": 65.13,
+          "vol_ratio": 2.16
+        },
+        {
+          "date": "2026-12-18",
+          "low": 65.42,
+          "high": 66.24,
+          "close": 65.7,
+          "vol_ratio": 2.25
+        },
+        {
+          "date": "2025-02-26",
+          "low": 64.736,
+          "high": 66.84,
+          "close": 64.961,
+          "vol_ratio": 2.04
+        }
+      ],
+      "zones_count": 14
+    },
+    {
+      "ticker": "AKE.PA",
+      "nom": "Arkema",
+      "date": "2026-12-29",
+      "close": 55.65,
+      "ema20": 55.124,
+      "ema50": 55.611,
+      "ema200": 56.178,
+      "rsi14": 53.0,
+      "atr14": 1.043,
+      "atr_pct": 1.87,
+      "atr_rising": false,
+      "vol_ratio": 0.39,
+      "high_52w": 63.65,
+      "dist_52w_pct": -12.57,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": true
       },
       "momentum_score": 40.0,
       "phase": "accumulation",
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-02-27",
-          "low": 47.812,
-          "high": 50.978,
-          "close": 50.537,
-          "vol_ratio": 2.41
+          "date": "2025-06-20",
+          "low": 55.679,
+          "high": 56.527,
+          "close": 55.962,
+          "vol_ratio": 2.24
         },
         {
-          "date": "2026-06-19",
-          "low": 49.98,
-          "high": 50.44,
-          "close": 50.32,
-          "vol_ratio": 2.77
+          "date": "2026-10-01",
+          "low": 54.0,
+          "high": 55.6,
+          "close": 54.0,
+          "vol_ratio": 2.28
         },
         {
-          "date": "2026-05-29",
-          "low": 50.18,
-          "high": 51.02,
-          "close": 50.46,
-          "vol_ratio": 4.39
+          "date": "2026-12-02",
+          "low": 53.9,
+          "high": 55.55,
+          "close": 54.8,
+          "vol_ratio": 2.5
         }
       ],
-      "zones_count": 15
+      "zones_count": 17
     },
     {
       "ticker": "SU.PA",
       "nom": "Schneider Electric",
-      "date": "2026-12-28",
-      "close": 236.95,
-      "ema20": 231.324,
-      "ema50": 238.295,
-      "ema200": 254.634,
-      "rsi14": 56.0,
-      "atr14": 5.663,
-      "atr_pct": 2.39,
+      "date": "2026-12-29",
+      "close": 238.5,
+      "ema20": 232.007,
+      "ema50": 238.303,
+      "ema200": 254.474,
+      "rsi14": 57.6,
+      "atr14": 5.387,
+      "atr_pct": 2.26,
       "atr_rising": false,
-      "vol_ratio": 0.33,
+      "vol_ratio": 0.69,
       "high_52w": 312.3,
-      "dist_52w_pct": -24.13,
+      "dist_52w_pct": -23.63,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -3908,91 +4104,42 @@
           "vol_ratio": 2.35
         },
         {
-          "date": "2025-07-31",
-          "low": 224.733,
-          "high": 237.533,
-          "close": 224.733,
-          "vol_ratio": 2.2
-        },
-        {
           "date": "2026-10-20",
           "low": 241.2,
           "high": 248.0,
           "close": 244.3,
           "vol_ratio": 2.28
+        },
+        {
+          "date": "2025-07-31",
+          "low": 224.733,
+          "high": 237.533,
+          "close": 224.733,
+          "vol_ratio": 2.2
         }
       ],
       "zones_count": 13
     },
     {
-      "ticker": "RI.PA",
-      "nom": "Pernod Ricard",
-      "date": "2026-12-28",
-      "close": 67.54,
-      "ema20": 69.08,
-      "ema50": 67.951,
-      "ema200": 65.737,
-      "rsi14": 40.7,
-      "atr14": 1.293,
-      "atr_pct": 1.91,
-      "atr_rising": false,
-      "vol_ratio": 0.55,
-      "high_52w": 81.733,
-      "dist_52w_pct": -17.37,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 35.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-08-27",
-          "low": 59.998,
-          "high": 65.551,
-          "close": 62.397,
-          "vol_ratio": 2.99
-        },
-        {
-          "date": "2025-11-21",
-          "low": 71.002,
-          "high": 74.316,
-          "close": 73.538,
-          "vol_ratio": 2.07
-        },
-        {
-          "date": "2025-11-24",
-          "low": 73.081,
-          "high": 74.367,
-          "close": 73.081,
-          "vol_ratio": 2.01
-        }
-      ],
-      "zones_count": 11
-    },
-    {
       "ticker": "ACA.PA",
       "nom": "Credit Agricole",
-      "date": "2026-12-28",
-      "close": 15.8,
-      "ema20": 15.516,
-      "ema50": 15.716,
-      "ema200": 16.167,
-      "rsi14": 57.0,
-      "atr14": 0.258,
-      "atr_pct": 1.63,
+      "date": "2026-12-29",
+      "close": 15.895,
+      "ema20": 15.552,
+      "ema50": 15.723,
+      "ema200": 16.164,
+      "rsi14": 59.1,
+      "atr14": 0.249,
+      "atr_pct": 1.57,
       "atr_rising": false,
-      "vol_ratio": 0.42,
+      "vol_ratio": 0.57,
       "high_52w": 19.688,
-      "dist_52w_pct": -19.75,
+      "dist_52w_pct": -19.27,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
-        "near_ema200": false
+        "near_ema200": true
       },
       "momentum_score": 35.0,
       "phase": "accumulation",
@@ -4025,23 +4172,23 @@
     {
       "ticker": "RXL.PA",
       "nom": "Rexel",
-      "date": "2026-12-28",
-      "close": 33.58,
-      "ema20": 33.376,
-      "ema50": 33.907,
-      "ema200": 34.451,
-      "rsi14": 50.6,
-      "atr14": 0.779,
-      "atr_pct": 2.32,
+      "date": "2026-12-29",
+      "close": 33.76,
+      "ema20": 33.413,
+      "ema50": 33.901,
+      "ema200": 34.444,
+      "rsi14": 52.0,
+      "atr14": 0.742,
+      "atr_pct": 2.2,
       "atr_rising": false,
-      "vol_ratio": 0.31,
+      "vol_ratio": 0.65,
       "high_52w": 39.8,
-      "dist_52w_pct": -15.63,
+      "dist_52w_pct": -15.18,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
-        "near_ema200": false
+        "near_ema200": true
       },
       "momentum_score": 35.0,
       "phase": "accumulation",
@@ -4074,18 +4221,18 @@
     {
       "ticker": "VK.PA",
       "nom": "Vallourec",
-      "date": "2026-12-28",
-      "close": 16.7,
-      "ema20": 16.106,
-      "ema50": 16.82,
-      "ema200": 18.55,
-      "rsi14": 56.4,
-      "atr14": 0.45,
-      "atr_pct": 2.69,
+      "date": "2026-12-29",
+      "close": 16.685,
+      "ema20": 16.161,
+      "ema50": 16.815,
+      "ema200": 18.532,
+      "rsi14": 56.1,
+      "atr14": 0.432,
+      "atr_pct": 2.59,
       "atr_rising": false,
-      "vol_ratio": 0.35,
+      "vol_ratio": 0.53,
       "high_52w": 27.67,
-      "dist_52w_pct": -39.65,
+      "dist_52w_pct": -39.7,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4123,18 +4270,18 @@
     {
       "ticker": "ICAD.PA",
       "nom": "Icade",
-      "date": "2026-12-28",
-      "close": 15.08,
-      "ema20": 14.657,
-      "ema50": 14.925,
-      "ema200": 16.801,
-      "rsi14": 61.5,
-      "atr14": 0.289,
-      "atr_pct": 1.92,
+      "date": "2026-12-29",
+      "close": 15.15,
+      "ema20": 14.704,
+      "ema50": 14.934,
+      "ema200": 16.784,
+      "rsi14": 62.9,
+      "atr14": 0.282,
+      "atr_pct": 1.86,
       "atr_rising": false,
-      "vol_ratio": 0.62,
+      "vol_ratio": 0.78,
       "high_52w": 20.63,
-      "dist_52w_pct": -26.9,
+      "dist_52w_pct": -26.56,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4170,69 +4317,20 @@
       "zones_count": 13
     },
     {
-      "ticker": "IPS.PA",
-      "nom": "Ipsos",
-      "date": "2026-12-28",
-      "close": 35.3,
-      "ema20": 34.712,
-      "ema50": 35.06,
-      "ema200": 35.398,
-      "rsi14": 55.0,
-      "atr14": 0.679,
-      "atr_pct": 1.92,
-      "atr_rising": false,
-      "vol_ratio": 0.59,
-      "high_52w": 42.98,
-      "dist_52w_pct": -17.87,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": true
-      },
-      "momentum_score": 35.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2025-08-26",
-          "low": 34.348,
-          "high": 36.252,
-          "close": 34.442,
-          "vol_ratio": 4.52
-        },
-        {
-          "date": "2025-04-04",
-          "low": 34.218,
-          "high": 36.406,
-          "close": 35.375,
-          "vol_ratio": 2.28
-        },
-        {
-          "date": "2026-09-18",
-          "low": 33.78,
-          "high": 34.72,
-          "close": 34.58,
-          "vol_ratio": 2.13
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "TRI.PA",
       "nom": "Trigano",
-      "date": "2026-12-28",
-      "close": 131.2,
-      "ema20": 129.126,
-      "ema50": 129.849,
-      "ema200": 138.613,
-      "rsi14": 56.7,
-      "atr14": 2.668,
-      "atr_pct": 2.03,
+      "date": "2026-12-29",
+      "close": 132.7,
+      "ema20": 129.466,
+      "ema50": 129.961,
+      "ema200": 138.554,
+      "rsi14": 60.3,
+      "atr14": 2.598,
+      "atr_pct": 1.96,
       "atr_rising": false,
-      "vol_ratio": 0.38,
+      "vol_ratio": 0.41,
       "high_52w": 172.898,
-      "dist_52w_pct": -24.12,
+      "dist_52w_pct": -23.25,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4270,18 +4368,18 @@
     {
       "ticker": "FR.PA",
       "nom": "Valeo",
-      "date": "2026-12-28",
-      "close": 11.88,
-      "ema20": 11.529,
-      "ema50": 11.803,
-      "ema200": 12.349,
-      "rsi14": 57.4,
-      "atr14": 0.381,
-      "atr_pct": 3.21,
+      "date": "2026-12-29",
+      "close": 12.01,
+      "ema20": 11.575,
+      "ema50": 11.811,
+      "ema200": 12.345,
+      "rsi14": 59.7,
+      "atr14": 0.367,
+      "atr_pct": 3.05,
       "atr_rising": false,
-      "vol_ratio": 0.4,
+      "vol_ratio": 0.54,
       "high_52w": 17.325,
-      "dist_52w_pct": -31.43,
+      "dist_52w_pct": -30.68,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4293,18 +4391,18 @@
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-10-23",
-          "low": 11.15,
-          "high": 12.325,
-          "close": 11.38,
-          "vol_ratio": 2.64
-        },
-        {
           "date": "2026-02-27",
           "low": 11.589,
           "high": 12.701,
           "close": 11.879,
           "vol_ratio": 2.69
+        },
+        {
+          "date": "2026-10-23",
+          "low": 11.15,
+          "high": 12.325,
+          "close": 11.38,
+          "vol_ratio": 2.64
         },
         {
           "date": "2025-10-24",
@@ -4319,18 +4417,18 @@
     {
       "ticker": "FRVIA.PA",
       "nom": "Forvia",
-      "date": "2026-12-28",
-      "close": 8.6,
-      "ema20": 8.536,
-      "ema50": 8.62,
-      "ema200": 9.362,
-      "rsi14": 50.9,
-      "atr14": 0.37,
-      "atr_pct": 4.31,
+      "date": "2026-12-29",
+      "close": 8.704,
+      "ema20": 8.552,
+      "ema50": 8.623,
+      "ema200": 9.356,
+      "rsi14": 52.9,
+      "atr14": 0.354,
+      "atr_pct": 4.06,
       "atr_rising": false,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.41,
       "high_52w": 15.03,
-      "dist_52w_pct": -42.78,
+      "dist_52w_pct": -42.09,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4349,18 +4447,67 @@
           "vol_ratio": 2.04
         },
         {
-          "date": "2026-12-16",
-          "low": 7.788,
-          "high": 8.594,
-          "close": 7.974,
-          "vol_ratio": 2.02
-        },
-        {
           "date": "2026-10-08",
           "low": 8.648,
           "high": 9.496,
           "close": 8.648,
           "vol_ratio": 2.97
+        },
+        {
+          "date": "2026-12-16",
+          "low": 7.788,
+          "high": 8.594,
+          "close": 7.974,
+          "vol_ratio": 2.02
+        }
+      ],
+      "zones_count": 20
+    },
+    {
+      "ticker": "MAU.PA",
+      "nom": "Maurel & Prom",
+      "date": "2026-12-29",
+      "close": 6.565,
+      "ema20": 6.461,
+      "ema50": 6.837,
+      "ema200": 7.357,
+      "rsi14": 50.9,
+      "atr14": 0.151,
+      "atr_pct": 2.31,
+      "atr_rising": false,
+      "vol_ratio": 0.72,
+      "high_52w": 10.914,
+      "dist_52w_pct": -39.85,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 35.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-11-30",
+          "low": 6.54,
+          "high": 6.645,
+          "close": 6.615,
+          "vol_ratio": 2.03
+        },
+        {
+          "date": "2026-12-11",
+          "low": 6.06,
+          "high": 6.4,
+          "close": 6.115,
+          "vol_ratio": 2.13
+        },
+        {
+          "date": "2026-02-16",
+          "low": 6.535,
+          "high": 7.303,
+          "close": 7.284,
+          "vol_ratio": 2.31
         }
       ],
       "zones_count": 20
@@ -4368,18 +4515,18 @@
     {
       "ticker": "PLX.PA",
       "nom": "Pluxee",
-      "date": "2026-12-28",
-      "close": 12.08,
-      "ema20": 11.606,
-      "ema50": 11.945,
-      "ema200": 12.5,
-      "rsi14": 59.2,
-      "atr14": 0.292,
-      "atr_pct": 2.42,
+      "date": "2026-12-29",
+      "close": 12.12,
+      "ema20": 11.655,
+      "ema50": 11.951,
+      "ema200": 12.497,
+      "rsi14": 59.9,
+      "atr14": 0.281,
+      "atr_pct": 2.32,
       "atr_rising": false,
-      "vol_ratio": 0.31,
+      "vol_ratio": 0.27,
       "high_52w": 15.472,
-      "dist_52w_pct": -21.92,
+      "dist_52w_pct": -21.67,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4398,86 +4545,86 @@
           "vol_ratio": 2.06
         },
         {
-          "date": "2026-10-29",
-          "low": 10.831,
-          "high": 12.911,
-          "close": 11.209,
-          "vol_ratio": 6.63
-        },
-        {
           "date": "2025-12-19",
           "low": 12.249,
           "high": 12.429,
           "close": 12.334,
           "vol_ratio": 2.41
+        },
+        {
+          "date": "2026-10-29",
+          "low": 10.831,
+          "high": 12.911,
+          "close": 11.209,
+          "vol_ratio": 6.63
         }
       ],
       "zones_count": 20
     },
     {
-      "ticker": "OPM.PA",
-      "nom": "OPmobility",
-      "date": "2026-12-28",
-      "close": 10.81,
-      "ema20": 9.995,
-      "ema50": 10.0,
-      "ema200": 11.801,
-      "rsi14": 70.4,
-      "atr14": 0.282,
-      "atr_pct": 2.61,
-      "atr_rising": true,
-      "vol_ratio": 0.52,
-      "high_52w": 17.559,
-      "dist_52w_pct": -38.44,
+      "ticker": "DG.PA",
+      "nom": "Vinci",
+      "date": "2026-12-29",
+      "close": 116.15,
+      "ema20": 116.211,
+      "ema50": 114.767,
+      "ema200": 116.347,
+      "rsi14": 51.1,
+      "atr14": 1.836,
+      "atr_pct": 1.58,
+      "atr_rising": false,
+      "vol_ratio": 0.41,
+      "high_52w": 137.595,
+      "dist_52w_pct": -15.59,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
-        "near_ema200": false
+        "near_ema200": true
       },
-      "momentum_score": 33.0,
-      "phase": "extension",
-      "phase_label": "Phase 3 - Extension",
+      "momentum_score": 32.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2025-05-14",
-          "low": 10.297,
-          "high": 10.771,
-          "close": 10.442,
-          "vol_ratio": 2.38
+          "date": "2026-11-30",
+          "low": 115.05,
+          "high": 116.2,
+          "close": 115.05,
+          "vol_ratio": 2.68
         },
         {
-          "date": "2025-06-26",
-          "low": 10.017,
-          "high": 10.5,
-          "close": 10.365,
-          "vol_ratio": 2.41
+          "date": "2025-06-20",
+          "low": 114.844,
+          "high": 116.321,
+          "close": 115.94,
+          "vol_ratio": 2.51
         },
         {
-          "date": "2025-07-09",
-          "low": 10.897,
-          "high": 11.844,
-          "close": 11.844,
-          "vol_ratio": 2.6
+          "date": "2025-12-19",
+          "low": 114.383,
+          "high": 116.017,
+          "close": 115.152,
+          "vol_ratio": 2.24
         }
       ],
-      "zones_count": 20
+      "zones_count": 13
     },
     {
       "ticker": "ITP.PA",
       "nom": "Interparfums",
-      "date": "2026-12-28",
-      "close": 34.48,
-      "ema20": 35.229,
-      "ema50": 34.692,
-      "ema200": 29.79,
-      "rsi14": 39.7,
-      "atr14": 0.627,
-      "atr_pct": 1.82,
+      "date": "2026-12-29",
+      "close": 34.34,
+      "ema20": 35.144,
+      "ema50": 34.678,
+      "ema200": 29.835,
+      "rsi14": 38.3,
+      "atr14": 0.603,
+      "atr_pct": 1.76,
       "atr_rising": false,
       "vol_ratio": 0.43,
       "high_52w": 37.52,
-      "dist_52w_pct": -8.1,
+      "dist_52w_pct": -8.48,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4513,69 +4660,118 @@
       "zones_count": 20
     },
     {
-      "ticker": "AKE.PA",
-      "nom": "Arkema",
-      "date": "2026-12-28",
-      "close": 55.15,
-      "ema20": 55.069,
-      "ema50": 55.61,
-      "ema200": 56.183,
-      "rsi14": 49.6,
-      "atr14": 1.084,
-      "atr_pct": 1.97,
+      "ticker": "RI.PA",
+      "nom": "Pernod Ricard",
+      "date": "2026-12-29",
+      "close": 67.08,
+      "ema20": 68.889,
+      "ema50": 67.917,
+      "ema200": 65.75,
+      "rsi14": 38.5,
+      "atr14": 1.25,
+      "atr_pct": 1.86,
       "atr_rising": false,
-      "vol_ratio": 0.44,
-      "high_52w": 63.65,
-      "dist_52w_pct": -13.35,
+      "vol_ratio": 0.53,
+      "high_52w": 81.733,
+      "dist_52w_pct": -17.93,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 25.0,
+      "phase": "accumulation",
+      "phase_label": "Phase 1 - Accumulation",
+      "zones_top3": [
+        {
+          "date": "2026-08-27",
+          "low": 59.998,
+          "high": 65.551,
+          "close": 62.397,
+          "vol_ratio": 2.99
+        },
+        {
+          "date": "2025-11-21",
+          "low": 71.002,
+          "high": 74.316,
+          "close": 73.538,
+          "vol_ratio": 2.07
+        },
+        {
+          "date": "2025-11-24",
+          "low": 73.081,
+          "high": 74.367,
+          "close": 73.081,
+          "vol_ratio": 2.01
+        }
+      ],
+      "zones_count": 11
+    },
+    {
+      "ticker": "TEP.PA",
+      "nom": "Teleperformance",
+      "date": "2026-12-29",
+      "close": 64.6,
+      "ema20": 63.78,
+      "ema50": 66.677,
+      "ema200": 65.115,
+      "rsi14": 49.8,
+      "atr14": 1.98,
+      "atr_pct": 3.06,
+      "atr_rising": false,
+      "vol_ratio": 0.65,
+      "high_52w": 82.7,
+      "dist_52w_pct": -21.89,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
         "near_ema200": true
       },
-      "momentum_score": 30.0,
+      "momentum_score": 25.0,
       "phase": "accumulation",
       "phase_label": "Phase 1 - Accumulation",
       "zones_top3": [
         {
-          "date": "2026-10-01",
-          "low": 54.0,
-          "high": 55.6,
-          "close": 54.0,
-          "vol_ratio": 2.28
+          "date": "2026-07-31",
+          "low": 55.5,
+          "high": 72.0,
+          "close": 69.0,
+          "vol_ratio": 4.35
         },
         {
-          "date": "2026-12-02",
-          "low": 53.9,
-          "high": 55.55,
-          "close": 54.8,
-          "vol_ratio": 2.5
+          "date": "2025-08-04",
+          "low": 61.132,
+          "high": 64.938,
+          "close": 61.357,
+          "vol_ratio": 2.13
         },
         {
-          "date": "2026-11-30",
-          "low": 54.15,
-          "high": 55.2,
-          "close": 54.2,
-          "vol_ratio": 2.34
+          "date": "2026-08-03",
+          "low": 63.76,
+          "high": 68.84,
+          "close": 64.96,
+          "vol_ratio": 2.0
         }
       ],
-      "zones_count": 17
+      "zones_count": 20
     },
     {
       "ticker": "ALO.PA",
       "nom": "Alstom",
-      "date": "2026-12-28",
-      "close": 9.266,
-      "ema20": 9.095,
-      "ema50": 10.507,
-      "ema200": 15.092,
-      "rsi14": 48.0,
-      "atr14": 0.351,
-      "atr_pct": 3.79,
+      "date": "2026-12-29",
+      "close": 9.36,
+      "ema20": 9.12,
+      "ema50": 10.462,
+      "ema200": 15.035,
+      "rsi14": 49.8,
+      "atr14": 0.334,
+      "atr_pct": 3.57,
       "atr_rising": false,
-      "vol_ratio": 0.51,
+      "vol_ratio": 0.62,
       "high_52w": 30.23,
-      "dist_52w_pct": -69.35,
+      "dist_52w_pct": -69.04,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4611,174 +4807,27 @@
       "zones_count": 19
     },
     {
-      "ticker": "MAU.PA",
-      "nom": "Maurel & Prom",
-      "date": "2026-12-28",
-      "close": 6.48,
-      "ema20": 6.45,
-      "ema50": 6.848,
-      "ema200": 7.365,
-      "rsi14": 47.1,
-      "atr14": 0.153,
-      "atr_pct": 2.37,
-      "atr_rising": false,
-      "vol_ratio": 0.84,
-      "high_52w": 10.914,
-      "dist_52w_pct": -40.63,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 25.0,
-      "phase": "accumulation",
-      "phase_label": "Phase 1 - Accumulation",
-      "zones_top3": [
-        {
-          "date": "2026-11-30",
-          "low": 6.54,
-          "high": 6.645,
-          "close": 6.615,
-          "vol_ratio": 2.03
-        },
-        {
-          "date": "2026-12-11",
-          "low": 6.06,
-          "high": 6.4,
-          "close": 6.115,
-          "vol_ratio": 2.13
-        },
-        {
-          "date": "2026-02-16",
-          "low": 6.535,
-          "high": 7.303,
-          "close": 7.284,
-          "vol_ratio": 2.31
-        }
-      ],
-      "zones_count": 20
-    },
-    {
-      "ticker": "ADOC.PA",
-      "nom": "Adocia",
-      "date": "2026-12-28",
-      "close": 3.114,
-      "ema20": 3.126,
-      "ema50": 3.194,
-      "ema200": 3.944,
-      "rsi14": 48.5,
-      "atr14": 0.228,
-      "atr_pct": 7.32,
-      "atr_rising": false,
-      "vol_ratio": 1.17,
-      "high_52w": 7.45,
-      "dist_52w_pct": -58.2,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 17.0,
-      "phase": "distribution",
-      "phase_label": "Phase 4 - Distribution / faiblesse",
-      "zones_top3": [
-        {
-          "date": "2026-12-17",
-          "low": 2.926,
-          "high": 3.378,
-          "close": 2.926,
-          "vol_ratio": 2.41
-        },
-        {
-          "date": "2026-10-28",
-          "low": 2.788,
-          "high": 3.34,
-          "close": 3.122,
-          "vol_ratio": 3.47
-        },
-        {
-          "date": "2026-10-30",
-          "low": 3.028,
-          "high": 3.384,
-          "close": 3.028,
-          "vol_ratio": 2.6
-        }
-      ],
-      "zones_count": 20
-    },
-    {
-      "ticker": "STLAP.PA",
-      "nom": "Stellantis",
-      "date": "2026-12-28",
-      "close": 2.905,
-      "ema20": 3.0,
-      "ema50": 3.354,
-      "ema200": 4.793,
-      "rsi14": 42.3,
-      "atr14": 0.169,
-      "atr_pct": 5.82,
-      "atr_rising": true,
-      "vol_ratio": 0.75,
-      "high_52w": 9.85,
-      "dist_52w_pct": -70.51,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 14.0,
-      "phase": "distribution",
-      "phase_label": "Phase 4 - Distribution / faiblesse",
-      "zones_top3": [
-        {
-          "date": "2026-12-09",
-          "low": 2.918,
-          "high": 3.044,
-          "close": 2.994,
-          "vol_ratio": 2.12
-        },
-        {
-          "date": "2026-12-11",
-          "low": 2.981,
-          "high": 3.138,
-          "close": 3.102,
-          "vol_ratio": 2.19
-        },
-        {
-          "date": "2026-12-14",
-          "low": 2.921,
-          "high": 3.23,
-          "close": 2.921,
-          "vol_ratio": 2.32
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "BB.PA",
       "nom": "Bic",
-      "date": "2026-12-28",
-      "close": 62.6,
-      "ema20": 63.547,
-      "ema50": 64.19,
-      "ema200": 61.481,
-      "rsi14": 39.2,
-      "atr14": 0.883,
-      "atr_pct": 1.41,
+      "date": "2026-12-29",
+      "close": 63.0,
+      "ema20": 63.495,
+      "ema50": 64.143,
+      "ema200": 61.496,
+      "rsi14": 43.5,
+      "atr14": 0.863,
+      "atr_pct": 1.37,
       "atr_rising": false,
-      "vol_ratio": 0.34,
+      "vol_ratio": 0.6,
       "high_52w": 69.5,
-      "dist_52w_pct": -9.93,
+      "dist_52w_pct": -9.35,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
-        "near_ema200": true
+        "near_ema200": false
       },
-      "momentum_score": 11.0,
+      "momentum_score": 21.0,
       "phase": "distribution",
       "phase_label": "Phase 4 - Distribution / faiblesse",
       "zones_top3": [
@@ -4807,69 +4856,20 @@
       "zones_count": 20
     },
     {
-      "ticker": "NANO.PA",
-      "nom": "Nanobiotix",
-      "date": "2026-12-28",
-      "close": 20.54,
-      "ema20": 24.405,
-      "ema50": 26.038,
-      "ema200": 27.014,
-      "rsi14": 34.7,
-      "atr14": 1.998,
-      "atr_pct": 9.73,
-      "atr_rising": true,
-      "vol_ratio": 1.19,
-      "high_52w": 47.66,
-      "dist_52w_pct": -56.9,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 11.0,
-      "phase": "distribution",
-      "phase_label": "Phase 4 - Distribution / faiblesse",
-      "zones_top3": [
-        {
-          "date": "2026-12-18",
-          "low": 17.75,
-          "high": 23.7,
-          "close": 19.08,
-          "vol_ratio": 7.66
-        },
-        {
-          "date": "2026-02-10",
-          "low": 19.02,
-          "high": 21.2,
-          "close": 20.85,
-          "vol_ratio": 2.83
-        },
-        {
-          "date": "2026-12-21",
-          "low": 18.29,
-          "high": 19.9,
-          "close": 18.9,
-          "vol_ratio": 3.06
-        }
-      ],
-      "zones_count": 20
-    },
-    {
       "ticker": "MC.PA",
       "nom": "LVMH",
-      "date": "2026-12-28",
-      "close": 375.5,
-      "ema20": 378.436,
-      "ema50": 387.12,
-      "ema200": 430.295,
-      "rsi14": 45.5,
-      "atr14": 8.25,
-      "atr_pct": 2.2,
+      "date": "2026-12-29",
+      "close": 372.3,
+      "ema20": 377.852,
+      "ema50": 386.539,
+      "ema200": 429.718,
+      "rsi14": 43.1,
+      "atr14": 7.986,
+      "atr_pct": 2.14,
       "atr_rising": false,
-      "vol_ratio": 0.46,
+      "vol_ratio": 0.58,
       "high_52w": 634.855,
-      "dist_52w_pct": -40.85,
+      "dist_52w_pct": -41.36,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4907,18 +4907,18 @@
     {
       "ticker": "RMS.PA",
       "nom": "Hermes International",
-      "date": "2026-12-28",
-      "close": 1208.5,
-      "ema20": 1221.339,
-      "ema50": 1271.074,
-      "ema200": 1503.556,
-      "rsi14": 42.2,
-      "atr14": 29.966,
-      "atr_pct": 2.48,
+      "date": "2026-12-29",
+      "close": 1205.0,
+      "ema20": 1219.783,
+      "ema50": 1268.483,
+      "ema200": 1500.585,
+      "rsi14": 41.3,
+      "atr14": 28.504,
+      "atr_pct": 2.37,
       "atr_rising": false,
-      "vol_ratio": 0.51,
+      "vol_ratio": 0.54,
       "high_52w": 2277.055,
-      "dist_52w_pct": -46.93,
+      "dist_52w_pct": -47.08,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -4954,18 +4954,67 @@
       "zones_count": 12
     },
     {
+      "ticker": "STLAP.PA",
+      "nom": "Stellantis",
+      "date": "2026-12-29",
+      "close": 2.904,
+      "ema20": 2.991,
+      "ema50": 3.336,
+      "ema200": 4.774,
+      "rsi14": 42.3,
+      "atr14": 0.161,
+      "atr_pct": 5.55,
+      "atr_rising": false,
+      "vol_ratio": 0.5,
+      "high_52w": 9.766,
+      "dist_52w_pct": -70.26,
+      "signals": {
+        "breakout_52w": false,
+        "volume_spike": false,
+        "ema_cross": null,
+        "near_ema200": false
+      },
+      "momentum_score": 10.0,
+      "phase": "distribution",
+      "phase_label": "Phase 4 - Distribution / faiblesse",
+      "zones_top3": [
+        {
+          "date": "2026-12-09",
+          "low": 2.918,
+          "high": 3.044,
+          "close": 2.994,
+          "vol_ratio": 2.12
+        },
+        {
+          "date": "2026-12-11",
+          "low": 2.981,
+          "high": 3.138,
+          "close": 3.102,
+          "vol_ratio": 2.19
+        },
+        {
+          "date": "2026-12-14",
+          "low": 2.921,
+          "high": 3.23,
+          "close": 2.921,
+          "vol_ratio": 2.32
+        }
+      ],
+      "zones_count": 20
+    },
+    {
       "ticker": "CA.PA",
       "nom": "Carrefour",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "close": 13.29,
-      "ema20": 13.434,
-      "ema50": 13.906,
-      "ema200": 14.617,
+      "ema20": 13.42,
+      "ema50": 13.882,
+      "ema200": 14.603,
       "rsi14": 42.0,
-      "atr14": 0.205,
-      "atr_pct": 1.55,
+      "atr14": 0.196,
+      "atr_pct": 1.48,
       "atr_rising": false,
-      "vol_ratio": 0.47,
+      "vol_ratio": 0.49,
       "high_52w": 16.96,
       "dist_52w_pct": -21.64,
       "signals": {
@@ -5003,99 +5052,50 @@
       "zones_count": 17
     },
     {
-      "ticker": "TEP.PA",
-      "nom": "Teleperformance",
-      "date": "2026-12-28",
-      "close": 63.52,
-      "ema20": 63.693,
-      "ema50": 66.762,
-      "ema200": 65.12,
-      "rsi14": 46.5,
-      "atr14": 2.044,
-      "atr_pct": 3.22,
-      "atr_rising": false,
-      "vol_ratio": 0.56,
-      "high_52w": 82.7,
-      "dist_52w_pct": -23.19,
+      "ticker": "NANO.PA",
+      "nom": "Nanobiotix",
+      "date": "2026-12-29",
+      "close": 21.16,
+      "ema20": 24.096,
+      "ema50": 25.847,
+      "ema200": 26.956,
+      "rsi14": 37.4,
+      "atr14": 1.922,
+      "atr_pct": 9.08,
+      "atr_rising": true,
+      "vol_ratio": 0.73,
+      "high_52w": 47.66,
+      "dist_52w_pct": -55.6,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
         "ema_cross": null,
         "near_ema200": false
       },
-      "momentum_score": 10.0,
+      "momentum_score": 4.0,
       "phase": "distribution",
       "phase_label": "Phase 4 - Distribution / faiblesse",
       "zones_top3": [
-        {
-          "date": "2026-07-31",
-          "low": 55.5,
-          "high": 72.0,
-          "close": 69.0,
-          "vol_ratio": 4.35
-        },
-        {
-          "date": "2025-08-04",
-          "low": 61.132,
-          "high": 64.938,
-          "close": 61.357,
-          "vol_ratio": 2.13
-        },
-        {
-          "date": "2026-05-29",
-          "low": 60.16,
-          "high": 63.38,
-          "close": 63.04,
-          "vol_ratio": 2.1
-        }
-      ],
-      "zones_count": 20
-    },
-    {
-      "ticker": "VLA.PA",
-      "nom": "Valneva SE",
-      "date": "2026-12-28",
-      "close": 2.297,
-      "ema20": 2.306,
-      "ema50": 2.402,
-      "ema200": 2.677,
-      "rsi14": 46.7,
-      "atr14": 0.084,
-      "atr_pct": 3.67,
-      "atr_rising": false,
-      "vol_ratio": 0.86,
-      "high_52w": 5.15,
-      "dist_52w_pct": -55.4,
-      "signals": {
-        "breakout_52w": false,
-        "volume_spike": false,
-        "ema_cross": null,
-        "near_ema200": false
-      },
-      "momentum_score": 10.0,
-      "phase": "distribution",
-      "phase_label": "Phase 4 - Distribution / faiblesse",
-      "zones_top3": [
-        {
-          "date": "2026-11-25",
-          "low": 2.195,
-          "high": 2.5,
-          "close": 2.32,
-          "vol_ratio": 2.8
-        },
         {
           "date": "2026-12-18",
-          "low": 2.148,
-          "high": 2.228,
-          "close": 2.175,
-          "vol_ratio": 2.19
+          "low": 17.75,
+          "high": 23.7,
+          "close": 19.08,
+          "vol_ratio": 7.66
         },
         {
-          "date": "2026-08-11",
-          "low": 2.379,
-          "high": 2.559,
-          "close": 2.48,
-          "vol_ratio": 4.58
+          "date": "2026-02-10",
+          "low": 19.02,
+          "high": 21.2,
+          "close": 20.85,
+          "vol_ratio": 2.83
+        },
+        {
+          "date": "2026-10-21",
+          "low": 20.2,
+          "high": 24.28,
+          "close": 24.06,
+          "vol_ratio": 2.63
         }
       ],
       "zones_count": 20
@@ -5103,18 +5103,18 @@
     {
       "ticker": "EL.PA",
       "nom": "EssilorLuxottica",
-      "date": "2026-12-28",
-      "close": 158.65,
-      "ema20": 164.404,
-      "ema50": 167.153,
-      "ema200": 178.929,
-      "rsi14": 34.9,
-      "atr14": 4.063,
-      "atr_pct": 2.56,
+      "date": "2026-12-29",
+      "close": 156.7,
+      "ema20": 163.671,
+      "ema50": 166.743,
+      "ema200": 178.708,
+      "rsi14": 32.3,
+      "atr14": 3.962,
+      "atr_pct": 2.53,
       "atr_rising": false,
-      "vol_ratio": 0.42,
+      "vol_ratio": 0.44,
       "high_52w": 279.495,
-      "dist_52w_pct": -43.24,
+      "dist_52w_pct": -43.93,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -5152,18 +5152,18 @@
     {
       "ticker": "KER.PA",
       "nom": "Kering",
-      "date": "2026-12-28",
-      "close": 151.88,
-      "ema20": 161.593,
-      "ema50": 177.912,
-      "ema200": 219.103,
-      "rsi14": 28.7,
-      "atr14": 4.826,
-      "atr_pct": 3.18,
+      "date": "2026-12-29",
+      "close": 150.18,
+      "ema20": 160.506,
+      "ema50": 176.824,
+      "ema200": 218.417,
+      "rsi14": 27.3,
+      "atr14": 4.688,
+      "atr_pct": 3.12,
       "atr_rising": false,
-      "vol_ratio": 0.57,
+      "vol_ratio": 0.67,
       "high_52w": 316.25,
-      "dist_52w_pct": -51.97,
+      "dist_52w_pct": -52.51,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -5201,16 +5201,16 @@
     {
       "ticker": "NEX.PA",
       "nom": "Nexans",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "close": 103.2,
-      "ema20": 108.035,
-      "ema50": 116.207,
-      "ema200": 127.547,
+      "ema20": 107.574,
+      "ema50": 115.697,
+      "ema200": 127.304,
       "rsi14": 38.9,
-      "atr14": 4.388,
-      "atr_pct": 4.25,
+      "atr14": 4.174,
+      "atr_pct": 4.05,
       "atr_rising": false,
-      "vol_ratio": 0.3,
+      "vol_ratio": 0.44,
       "high_52w": 165.963,
       "dist_52w_pct": -37.82,
       "signals": {
@@ -5250,18 +5250,18 @@
     {
       "ticker": "ERA.PA",
       "nom": "Eramet",
-      "date": "2026-12-28",
-      "close": 17.44,
-      "ema20": 17.713,
-      "ema50": 23.269,
-      "ema200": 38.633,
-      "rsi14": 39.8,
-      "atr14": 1.006,
-      "atr_pct": 5.77,
+      "date": "2026-12-29",
+      "close": 17.16,
+      "ema20": 17.661,
+      "ema50": 23.03,
+      "ema200": 38.42,
+      "rsi14": 38.3,
+      "atr14": 0.973,
+      "atr_pct": 5.67,
       "atr_rising": false,
       "vol_ratio": 0.52,
       "high_52w": 88.2,
-      "dist_52w_pct": -80.23,
+      "dist_52w_pct": -80.54,
       "signals": {
         "breakout_52w": false,
         "volume_spike": false,
@@ -5273,6 +5273,13 @@
       "phase_label": "Phase 4 - Distribution / faiblesse",
       "zones_top3": [
         {
+          "date": "2026-12-02",
+          "low": 16.07,
+          "high": 17.03,
+          "close": 17.03,
+          "vol_ratio": 2.37
+        },
+        {
           "date": "2026-11-18",
           "low": 17.56,
           "high": 18.5,
@@ -5280,18 +5287,11 @@
           "vol_ratio": 4.01
         },
         {
-          "date": "2026-11-17",
-          "low": 17.59,
-          "high": 18.72,
-          "close": 18.24,
-          "vol_ratio": 5.5
-        },
-        {
-          "date": "2026-12-02",
-          "low": 16.07,
-          "high": 17.03,
-          "close": 17.03,
-          "vol_ratio": 2.37
+          "date": "2026-11-24",
+          "low": 15.61,
+          "high": 16.8,
+          "close": 16.8,
+          "vol_ratio": 2.15
         }
       ],
       "zones_count": 20
